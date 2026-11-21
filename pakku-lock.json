@@ -4552,6 +4552,49 @@
             ]
         },
         {
+            "pakku_id": "ycKdorZVslUqgius",
+            "pakku_links": [
+                "sscVhAQJqsV1YuUd"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "emojiful"
+            },
+            "name": {
+                "modrinth": "Emojiful"
+            },
+            "id": {
+                "modrinth": "72GXx2MO"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Emojiful-Fabric-1.20.1-4.2.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/72GXx2MO/versions/ELIJcdMH/Emojiful-Fabric-1.20.1-4.2.0.jar",
+                    "id": "ELIJcdMH",
+                    "parent_id": "72GXx2MO",
+                    "hashes": {
+                        "sha512": "363b799145e1510bbd4a9df62d34933ad74090fa4761d25f26f3c6599888c3df86a93a901597ab3ae3373e4363e2f5c49bbc80ab08d45a0ff4bac5f613d654ce",
+                        "sha1": "647c971125e49234847fe97bf874e43d19c6c713"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 297767,
+                    "date_published": "2023-08-17T16:17:42.243794Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "mYVSOr19HQPVzyV1",
             "pakku_links": [
                 "sscVhAQJqsV1YuUd"
