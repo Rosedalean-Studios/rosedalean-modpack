@@ -1,0 +1,21 @@
+
+# The default difficulty selected for newly created worlds.
+defaultDifficulty = "NORMAL"
+
+# Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = [ 
+    "vanilla", 
+    "create:dynamic_data", 
+    "fabric", 
+    "scholar:chiseled_bookshelf_colored_books", 
+    "scholar:colored_books", 
+    "Moonlight Mods Dynamic Assets", 
+    "file/LowOnFire v26.2§8.zip", 
+    "file/Clean Connected Glass [1.20-26.x].zip", 
+    "file/FA+Player-v1.1.zip", 
+    "file/FreshAnimations_v1.11.2_1.20+.zip"
+ ]
+
+# Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false
+
