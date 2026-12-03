@@ -123,5 +123,11 @@
         "athena-ctm": {
             "side": "BOTH"
         }
+    },
+    "publish": {
+        "modrinth": "shAGUyEd",
+        "release_type": "beta",
+        "changelog": "update-checker/versions/{version}/changelog.txt",
+        "metadata": "update-checker/meta.json"
     }
 }

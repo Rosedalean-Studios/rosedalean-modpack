@@ -9,6 +9,8 @@
 - Carry On
 - Emojiful
 - FancyMenu
+- HT's TreeChop
+- Icy's Better Horses
 - Show Me Your Skin!
 - JourneyMap (server-side)
 - JourneyMap Shared Maps (server-side)
@@ -94,6 +96,7 @@
 - Replaced Cosmetic Armor with Show Me Your Skin!
 - Removed emoticons from Styled Chat in favour of Emojiful
 - Added KubeJS scripts for Meadow woodcutter recipes, disabling the `/wine` command, the `/setsize` command, Via Romana path block tags, and Supplementaries jar and cage catchable entity tags
+- Replaced the Minecraft main menu logo with a custom animated Rosedalean SMP logo using FancyMenu
 
 ### Removed
 - Essential Commands
