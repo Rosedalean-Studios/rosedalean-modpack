@@ -133,11 +133,11 @@ mob-spawning:
       mobcap: 20
       spawn-interval: 400
 
-    - category: 'GLARES'
+    - category: 'FRIENDSANDFOES_GLARES'
       mobcap: 10
       spawn-interval: 10
 
-    - category: 'RASCALS'
+    - category: 'FRIENDSANDFOES_RASCALS'
       mobcap: 1
       spawn-interval: 10
 
