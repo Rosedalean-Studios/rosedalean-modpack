@@ -2706,52 +2706,6 @@
             ]
         },
         {
-            "pakku_id": "sw25agYE0hIwNnGG",
-            "pakku_links": [
-                "qsmShYrjtTeOpAYX",
-                "iEv2kdXf9djUrhol"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "cosmetic-armor"
-            },
-            "name": {
-                "modrinth": "Cosmetic Armor"
-            },
-            "id": {
-                "modrinth": "JrIYhb1P"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "CosmeticArmor-1.20-1.6.0.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/JrIYhb1P/versions/wPdj2uLD/CosmeticArmor-1.20-1.6.0.jar",
-                    "id": "wPdj2uLD",
-                    "parent_id": "JrIYhb1P",
-                    "hashes": {
-                        "sha512": "426792cb538e73962374f638cee3182fa1c3e28acbdc5a61b534ee70149ffc955db652c820caf4fc4a27acd980f522e419f5f580c55683d985723a314caf2c96",
-                        "sha1": "6adc25ad26e9c0641bf48fb67eb8d05dae2911b1"
-                    },
-                    "required_dependencies": [
-                        "5aaWibi9",
-                        "P7dR8mSH"
-                    ],
-                    "size": 20221,
-                    "date_published": "2023-07-16T01:03:42.661375Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "5MQxYfZGXn4PFkUd",
             "type": "MOD",
             "side": "CLIENT",
@@ -9044,6 +8998,51 @@
                     "required_dependencies": [],
                     "size": 815594,
                     "date_published": "2024-11-22T21:48:01.880057Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "gvAU0gAiF2F2SttL",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol",
+                "pksMpOCpfSr9t6dJ"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "show-me-your-skin"
+            },
+            "name": {
+                "modrinth": "Show Me Your Skin!"
+            },
+            "id": {
+                "modrinth": "bD7YqcA3"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "show-me-your-skin-1.9.0+1.20.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bD7YqcA3/versions/acq6mVBP/show-me-your-skin-1.9.0+1.20.jar",
+                    "id": "acq6mVBP",
+                    "parent_id": "bD7YqcA3",
+                    "hashes": {
+                        "sha512": "5ff9b94196a1a39b06e62fd4b4108ea31a908cb66a5dd381880e4724ebb403754ec34479e1613f23d4b97b5ed51d126a8de407bb199dbc17f9eec6bd85b19a58",
+                        "sha1": "f924bf37084ddb6db777c99893c04bd79ed0139c"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "IwCkru1D"
+                    ],
+                    "size": 262295,
+                    "date_published": "2024-04-20T09:13:36.261505Z"
                 }
             ]
         },
