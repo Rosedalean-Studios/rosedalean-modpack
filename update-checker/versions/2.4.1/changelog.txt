@@ -1,0 +1,9 @@
+## Changelog 2.4.1
+
+### Changed
+- Disabled `useEndBiomeCache` in C2ME server config to fix a Mixin conflict with Biolith
+- Removed the broken `ectolum:glowing_smithing` recipe via KubeJS to fix a packet encoding crash on player join
+- Disabled BCLib `auto_sync` in `config/bclib/server.json`
+
+### Removed
+- Icterine (server-side)
