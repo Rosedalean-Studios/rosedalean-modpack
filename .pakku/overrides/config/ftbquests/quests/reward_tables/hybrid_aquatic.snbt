@@ -1,5 +1,5 @@
 {
-	icon: "hybrid-aquatic:raw_shrimp"
+	icon: "hybrid_aquatic:raw_shrimp"
 	id: "666E3D421267CB83"
 	loot_size: 1
 	order_index: 6
@@ -7,7 +7,7 @@
 		{
 			item: {
 				Count: 1
-				id: "hybrid-aquatic:message_in_a_bottle"
+				id: "hybrid_aquatic:message_in_a_bottle"
 				tag: {
 					BlockEntityTag: {
 						variant: "bottle"
@@ -15,18 +15,18 @@
 				}
 			}
 		}
-		{ item: "hybrid-aquatic:tiger_shark_plushie" }
-		{ item: "hybrid-aquatic:raw_shrimp" }
+		{ item: "hybrid_aquatic:tiger_shark_plushie" }
+		{ item: "hybrid_aquatic:raw_shrimp" }
 		{
 			item: {
 				Count: 1
-				id: "hybrid-aquatic:turtle_chestplate"
+				id: "hybrid_aquatic:turtle_chestplate"
 				tag: {
 					Damage: 0
 				}
 			}
 		}
-		{ item: "hybrid-aquatic:goldfish_spawn_egg" }
+		{ item: "hybrid_aquatic:goldfish_spawn_egg" }
 	]
 	title: "Hybrid aquatic"
 }

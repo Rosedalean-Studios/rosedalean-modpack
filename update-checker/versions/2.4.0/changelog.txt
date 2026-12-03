@@ -6,6 +6,16 @@
 - Yet Another World Protector
 - Auth Me
 - Syrup Essentials
+- Carry On
+- Emojiful
+- JourneyMap (server-side)
+- JourneyMap Shared Maps (server-side)
+- Axiom (server-side)
+- Bluemap Frontiers (server-side)
+- Edger (server-side)
+- LOD Server Support (server-side)
+- MapFrontiers (server-side)
+- WorldEdit (server-side)
 
 ### Updated
 - Fabric Loader from 0.19.2 to 0.20.1
@@ -77,6 +87,13 @@
 - Enabled Indium on both the client and server
 - Enabled Athena CTM on both the client and server
 - Replaced Essential Commands with Syrup Essentials
+- Replaced Ledger with Edger on the server
+- Replaced Pick Up Me with Carry On
+- Removed emoticons from Styled Chat in favour of Emojiful
+- Added KubeJS scripts for Meadow woodcutter recipes, disabling the `/wine` command, the `/setsize` command, Via Romana path block tags, and Supplementaries jar and cage catchable entity tags
 
 ### Removed
+- Essential Commands
+- Ledger
+- Pick Up Me
 - Removed the experience cake filling recipe and regular experience nugget grinding recipe

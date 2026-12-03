@@ -125,16 +125,23 @@
 				"5B373D9FF215F2E1"
 				"09FF1C80F7B89C1A"
 			]
+			icon: "beachparty:beachparty_banner"
 			id: "284887A3037D4065"
-			rewards: [{
-				id: "4DA11C1DA46AA5A1"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "4DA11C1DA46AA5A1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "58917E10650AF986"
+					item: "beachparty:beachparty_banner"
+					type: "item"
+				}
+			]
 			tasks: [{
-				id: "3B97CFFA8C5CFD15"
-				item: "beachparty:beachparty_banner"
-				type: "item"
+				id: "09DE20C728AD517A"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 4.5d

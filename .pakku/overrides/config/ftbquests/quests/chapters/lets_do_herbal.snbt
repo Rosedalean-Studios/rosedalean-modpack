@@ -151,7 +151,7 @@
 				item: "herbalbrews:dried_green_tea_leaf_block"
 				type: "item"
 			}]
-			x: -0.5d
+			x: 0.5d
 			y: -5.0d
 		}
 		{
@@ -167,28 +167,11 @@
 				item: "herbalbrews:dried_green_tea"
 				type: "item"
 			}]
-			x: -0.5d
+			x: 0.5d
 			y: -6.0d
 		}
 		{
-			dependencies: ["035805390529A084"]
-			description: ["Oh oopsie you left your block out in the sun for to long !"]
-			id: "3084E6CAF2D2A36D"
-			rewards: [{
-				id: "5C77FF42B831D362"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "41B0B90F93EA3805"
-				item: "herbalbrews:black_tea_leaf_block"
-				type: "item"
-			}]
-			x: 1.5d
-			y: -5.0d
-		}
-		{
-			dependencies: ["3084E6CAF2D2A36D"]
+			dependencies: ["1242D5BB8BAAA6A2"]
 			id: "31EE4D5C005A3B8B"
 			rewards: [{
 				id: "22A85296A9082B19"
@@ -201,13 +184,10 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: -6.0d
+			y: -7.5d
 		}
 		{
-			dependencies: [
-				"1242D5BB8BAAA6A2"
-				"31EE4D5C005A3B8B"
-			]
+			dependencies: ["1242D5BB8BAAA6A2"]
 			id: "5A637321D7EB8457"
 			rewards: [{
 				id: "012AF693175DC142"
@@ -223,24 +203,7 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["5A637321D7EB8457"]
-			description: ["Place that sucker in the sun !"]
-			id: "53016560A443D9A1"
-			rewards: [{
-				id: "117A703EF42119E1"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "2DC7B096B5E1436C"
-				item: "herbalbrews:oolong_tea_leaf_block"
-				type: "item"
-			}]
-			x: 0.5d
-			y: -8.0d
-		}
-		{
-			dependencies: ["53016560A443D9A1"]
+			dependencies: ["1242D5BB8BAAA6A2"]
 			id: "408A45E5898A301C"
 			rewards: [{
 				id: "591457AEAB45665F"
@@ -252,8 +215,8 @@
 				item: "herbalbrews:dried_oolong_tea"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -9.0d
+			x: -0.5d
+			y: -7.5d
 		}
 		{
 			dependencies: [

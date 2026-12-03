@@ -977,16 +977,23 @@
 				"0A45DE152C76429D"
 				"0BB5BE999083C9D3"
 			]
+			icon: "bakery:bakery_banner"
 			id: "05EB41863C942314"
-			rewards: [{
-				id: "4F153EF72CB75CDD"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "4F153EF72CB75CDD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "691FD9057C00A7E6"
+					item: "bakery:bakery_banner"
+					type: "item"
+				}
+			]
 			tasks: [{
-				id: "76B3B0E41C85088C"
-				item: "bakery:bakery_banner"
-				type: "item"
+				id: "04428913495D7286"
+				type: "checkmark"
 			}]
 			x: 10.5d
 			y: 0.0d
