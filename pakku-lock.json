@@ -5160,6 +5160,52 @@
             ]
         },
         {
+            "pakku_id": "RVAKtWg1c21QaKnB",
+            "pakku_links": [
+                "EF9hEiyiATS485xr",
+                "ascllmNFepHN5AV0",
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "fancymenu"
+            },
+            "name": {
+                "modrinth": "FancyMenu"
+            },
+            "id": {
+                "modrinth": "Wq5SjeWM"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "fancymenu_fabric_3.11.0_MC_1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/vtgwT2qU/fancymenu_fabric_3.11.0_MC_1.20.1.jar",
+                    "id": "vtgwT2qU",
+                    "parent_id": "Wq5SjeWM",
+                    "hashes": {
+                        "sha512": "b94d76889ef093e963c93b0930d482ca61fdbce04ba60d722bc92c208a291f5cee984f0f7f7e188f8e1fbdcac96cdd93e0c388c9f7ec69c13a2c02995d2e1d4a",
+                        "sha1": "d98ebdf6df341788e9ab435f8d40df76b5dc8bea"
+                    },
+                    "required_dependencies": [
+                        "CVT4pFB2",
+                        "J81TRJWm",
+                        "P7dR8mSH"
+                    ],
+                    "size": 38491160,
+                    "date_published": "2026-11-23T01:34:06.223180Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "isROLDqQUvtniXek",
             "type": "MOD",
             "side": "CLIENT",
@@ -6490,6 +6536,48 @@
             ]
         },
         {
+            "pakku_id": "ascllmNFepHN5AV0",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "konkrete"
+            },
+            "name": {
+                "modrinth": "Konkrete"
+            },
+            "id": {
+                "modrinth": "J81TRJWm"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "konkrete_fabric_1.8.1_MC_1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+                    "id": "RlBGFlWp",
+                    "parent_id": "J81TRJWm",
+                    "hashes": {
+                        "sha512": "ca65343bd3b063f3e0f68cc1d40da1969cf07ca038670f22a2bac91c2f34162f2c455ceb309680d57da13267ffc99fc7f8d40bb9451e93ff56ab2a688c0e3a45",
+                        "sha1": "38d3201d95a08bdeb12a8cd3687c6d0b8f5e7f3d"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 892067,
+                    "date_published": "2024-02-28T06:57:12.187781Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "xNj7CyvhBr6ceQx0",
             "type": "MOD",
             "side": "BOTH",
@@ -7326,6 +7414,51 @@
                     ],
                     "size": 2221323,
                     "date_published": "2026-12-02T14:27:36.329911Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "EF9hEiyiATS485xr",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "melody"
+            },
+            "name": {
+                "modrinth": "Melody"
+            },
+            "id": {
+                "modrinth": "CVT4pFB2"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+                    "id": "2o0oW8Yv",
+                    "parent_id": "CVT4pFB2",
+                    "hashes": {
+                        "sha512": "3d3379e07eae001860aa71379abe310cda6642965cd55a8d274dacef1b63d8c85fd0663abeec2d247ac1a631bd08b12dace8758f4a035d344e27db5edfe581c5",
+                        "sha1": "15eeff0c0fd8b4734492915c656077592b2d9e67"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 39696,
+                    "date_published": "2024-02-27T04:49:07.808485Z"
                 }
             ]
         },

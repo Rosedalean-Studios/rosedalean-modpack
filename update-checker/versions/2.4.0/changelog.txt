@@ -8,6 +8,7 @@
 - Syrup Essentials
 - Carry On
 - Emojiful
+- FancyMenu
 - Show Me Your Skin!
 - JourneyMap (server-side)
 - JourneyMap Shared Maps (server-side)
