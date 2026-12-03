@@ -53,8 +53,6 @@ ServerEvents.recipes(event => {
         }
     );
 
-    event.remove({ id: 'create_enchantment_industry:filling/experience_cake' });
-    
     replaceRecipe(
         'create_enchantment_industry:filling/experience_bottle',
         {

@@ -99,4 +99,4 @@
 - Ledger
 - Pick Up Me
 - Cosmetic Armor
-- Removed the experience cake filling recipe and regular experience nugget grinding recipe
+- Removed the regular experience nugget grinding recipe
