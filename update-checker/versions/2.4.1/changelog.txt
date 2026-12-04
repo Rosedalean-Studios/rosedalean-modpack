@@ -5,6 +5,7 @@
 - Removed the broken `ectolum:glowing_smithing` recipe via KubeJS to fix a packet encoding crash on player join
 - Disabled BCLib `auto_sync` in `config/bclib/server.json`
 - Updated `GLARES` and `RASCALS` to `FRIENDSANDFOES_GLARES` and `FRIENDSANDFOES_RASCALS` in ServerCore's `config.yml` so ServerCore loads cleanly instead of setting `chunk-tick distance` to `-1`
+- Excluded Naturalist's whale (`naturalist:whale`) from Supplementaries jar and cage catchable entity tags
 
 ### Removed
 - Icterine (server-side)

@@ -26,7 +26,8 @@ ServerEvents.tags('entity_type', event => {
       'minecraft:ender_dragon',
       'minecraft:wither',
       'minecraft:warden',
-      'minecraft:elder_guardian'
+      'minecraft:elder_guardian',
+      'naturalist:whale'
     ])
   })
 })
