@@ -2706,6 +2706,52 @@
             ]
         },
         {
+            "pakku_id": "brmRe1IMkWPMRaVO",
+            "pakku_links": [
+                "qsmShYrjtTeOpAYX",
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "cosmetic-armor"
+            },
+            "name": {
+                "modrinth": "Cosmetic Armor"
+            },
+            "id": {
+                "modrinth": "JrIYhb1P"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "CosmeticArmor-1.20-1.6.0.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/JrIYhb1P/versions/wPdj2uLD/CosmeticArmor-1.20-1.6.0.jar",
+                    "id": "wPdj2uLD",
+                    "parent_id": "JrIYhb1P",
+                    "hashes": {
+                        "sha512": "426792cb538e73962374f638cee3182fa1c3e28acbdc5a61b534ee70149ffc955db652c820caf4fc4a27acd980f522e419f5f580c55683d985723a314caf2c96",
+                        "sha1": "6adc25ad26e9c0641bf48fb67eb8d05dae2911b1"
+                    },
+                    "required_dependencies": [
+                        "5aaWibi9",
+                        "P7dR8mSH"
+                    ],
+                    "size": 20221,
+                    "date_published": "2023-07-16T01:03:42.661375Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "5MQxYfZGXn4PFkUd",
             "type": "MOD",
             "side": "CLIENT",
@@ -3160,7 +3206,10 @@
             ]
         },
         {
-            "pakku_id": "fet8S8K820ZMZRGl",
+            "pakku_id": "Z9jddSBlfHyk6e1D",
+            "pakku_links": [
+                "YVisKdMgdqvceVbs"
+            ],
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -3175,7 +3224,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "copycats-3.0.10+mc.1.20.1-fabric.jar",
+                    "file_name": "copycats-3.0.8+mc.1.20.1-fabric.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3183,18 +3232,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/E0aagkjc/copycats-3.0.10+mc.1.20.1-fabric.jar",
-                    "id": "E0aagkjc",
+                    "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/pPGFgA7j/copycats-3.0.8+mc.1.20.1-fabric.jar",
+                    "id": "pPGFgA7j",
                     "parent_id": "UT2M39wf",
                     "hashes": {
-                        "sha512": "4f54a23e15a190826195ad7ed2ec48ec5e9bcf5ddc7379fd837a43d4076fe50e2fb3d0674b2f018d101d6cd03613b80975e6fbe20dea2abfc8098bbebff0e096",
-                        "sha1": "63b396c6abaeba52eeb403cb095682a603700629"
+                        "sha512": "f14ac42adca79b7dedf09fe43fd5b19d3ab2d75ed0e5e74b522e5c9848750d5f7c1eeba65b68177855dceab8dc946958959620f4c14e79e656344bf92f331b13",
+                        "sha1": "a5e432c4cdc0692a2b1d98c239cf1f3e756d7155"
                     },
                     "required_dependencies": [
                         "Xbc0uyRg"
                     ],
-                    "size": 2004438,
-                    "date_published": "2026-09-06T13:50:50.044616Z"
+                    "size": 2004417,
+                    "date_published": "2026-08-20T15:14:55.052335Z"
                 }
             ]
         },

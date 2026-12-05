@@ -41,6 +41,16 @@
           "generic": "https://github.com/Rosedalean-SMP/rosedalean-modpack"
         }
       }
+    },
+    {
+      "id": "2.4.1",
+      "releasedAt": 1796429802000,
+      "promotions": {
+        "downloads": {
+          "modrinth": "https://modrinth.com/modpack/rosedalean-smp/version/2.4.1",
+          "generic": "https://github.com/Rosedalean-SMP/rosedalean-modpack"
+        }
+      }
     }
   ]
 }
