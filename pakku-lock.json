@@ -2432,6 +2432,48 @@
             ]
         },
         {
+            "pakku_id": "jS3nXdNhoYGQcnYT",
+            "pakku_links": [
+                "ychltPYcGB2p1kkB"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "colorwheel"
+            },
+            "name": {
+                "modrinth": "Colorwheel"
+            },
+            "id": {
+                "modrinth": "BzHgFoGz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "colorwheel-fabric-1.3.3+mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/f0rZ01T7/colorwheel-fabric-1.3.3+mc1.20.1.jar",
+                    "id": "f0rZ01T7",
+                    "parent_id": "BzHgFoGz",
+                    "hashes": {
+                        "sha512": "4a81571fb923a6eb2a4fee97faae48588f913432abd28cccc84a60f6a0f4d5f1151406918591718ba998b4e29d9e46e7e43973bc71eb98e3cdd13a65bc8bd172",
+                        "sha1": "e004732e6ff1c0532b3fe780ba0126e376f8799c"
+                    },
+                    "required_dependencies": [
+                        "YL57xq9U"
+                    ],
+                    "size": 510387,
+                    "date_published": "2026-12-05T12:30:00.362268Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "zqCLC0NQrNaQ2JAk",
             "type": "SHADER",
             "side": "CLIENT",
