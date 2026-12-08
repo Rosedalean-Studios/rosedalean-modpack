@@ -3462,6 +3462,50 @@
             ]
         },
         {
+            "pakku_id": "f3GFw2ow8SHA6weC",
+            "pakku_links": [
+                "YVisKdMgdqvceVbs",
+                "5le2rufwPniqiQ3s"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "create-nowheel"
+            },
+            "name": {
+                "modrinth": "Create: Nowheel"
+            },
+            "id": {
+                "modrinth": "c47YxuuI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "nowheel-2.1.1+1.20.1fabric.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/c47YxuuI/versions/5Lpc8HCI/nowheel-2.1.1+1.20.1fabric.jar",
+                    "id": "5Lpc8HCI",
+                    "parent_id": "c47YxuuI",
+                    "hashes": {
+                        "sha512": "a38e18acb6cc4dde773e41e7f23f4af22600b902e97fd50410fab14edc816274dea8a236b7c73d20121e298346b2d7949a5c64f3ca7da565af5cc5bd099a3be3",
+                        "sha1": "fbb1e27463d1bca74d6b98d407a5f77632db0c0a"
+                    },
+                    "required_dependencies": [
+                        "Xbc0uyRg",
+                        "NNAgCjsB"
+                    ],
+                    "size": 86833,
+                    "date_published": "2026-09-21T20:28:09.365766Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "DQ6DC2jgEA70LozQ",
             "type": "MOD",
             "side": "BOTH",
