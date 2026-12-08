@@ -22,6 +22,7 @@
 - Complementary Shaders - Reimagined from r5.10 to r5.10.1
 
 ### Changed
+- Fixed FancyMenu title screen customization not applying by replacing `title_screen` with `net.minecraft.class_442` in `config/fancymenu/customizablemenus.txt`
 - Added `config/forgottengraves.json` configuration override for Forgotten Graves
 - Added `config/neruina.json` configuration override for Neruina with auto-kill for ticking entities enabled
 - Removed `config/c2me.toml` server configuration override

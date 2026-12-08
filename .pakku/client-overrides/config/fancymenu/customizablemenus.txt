@@ -1,4 +1,4 @@
 type = customizablemenus
 
-title_screen {
+net.minecraft.class_442 {
 }
