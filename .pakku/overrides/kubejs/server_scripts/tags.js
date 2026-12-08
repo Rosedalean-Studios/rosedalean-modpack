@@ -11,6 +11,7 @@ const blocks = [
 ServerEvents.tags('block', event => {
   event.add('via_romana:path_block', blocks)
   event.add('via_romana:path_block', /^chipped:.*/)
+  event.add('via_romana:path_block', /^copycats:.*/)
 })
 
 ServerEvents.tags('entity_type', event => {

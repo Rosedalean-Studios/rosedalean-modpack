@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
             output: 'minecraft:dragon_egg',
             pattern: ['XZX', 'ZYZ', 'XZX'],
             key: {
-                X: 'minecraft:chorus_fruit',
+                X: 'minecraft:chorus_flower',
                 Y: 'minecraft:diamond_block',
                 Z: 'minecraft:black_dye'
             }

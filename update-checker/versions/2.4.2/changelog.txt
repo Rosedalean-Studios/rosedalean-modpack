@@ -27,6 +27,8 @@
 - Added `config/forgottengraves.json` configuration override for Forgotten Graves
 - Added `config/neruina.json` configuration override for Neruina with auto-kill for ticking entities enabled
 - Removed `config/c2me.toml` server configuration override
+- Changed the peaceful Dragon Egg recipe in KubeJS to use Chorus Flower instead of Chorus Fruit
+- Added Copycats+ blocks (`/^copycats:.*/`) to the Via Romana `via_romana:path_block` block tag in KubeJS
 
 ### Removed
 - Concurrent Chunk Management Engine (C2ME, server-side)
