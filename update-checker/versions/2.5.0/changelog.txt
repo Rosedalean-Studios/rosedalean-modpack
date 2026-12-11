@@ -1,0 +1,4 @@
+## Changelog 2.5.0
+
+### Changed
+- Disabled `assign-groups-by-permissions` in `config/tab/config.yml` (TAB server configuration override). TAB now takes player groups from the permission plugin instead of permission nodes
