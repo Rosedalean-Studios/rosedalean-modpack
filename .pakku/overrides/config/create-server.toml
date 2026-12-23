@@ -16,7 +16,7 @@
 	lightSourceCountForRefinedRadiance = 10
 	#.
 	#Allow the Mechanical Saw to process entire stacks at a time.
-	bulkCutting = false
+	bulkCutting = true
 	#.
 	#Allow any stonecutting recipes to be processed by a Mechanical Saw.
 	allowStonecuttingOnSaw = true
@@ -42,7 +42,7 @@
 	#.
 	#.
 	#Allow the Mechanical Press to process entire stacks at a time.
-	bulkPressing = false
+	bulkPressing = true
 	#.
 	#Allow supported potions to be brewed by a Mechanical Mixer + Basin.
 	allowBrewingInMixer = true
@@ -77,7 +77,7 @@
 	#.
 	#Game ticks between Kinetic Blocks checking whether their source is still valid.
 	#Range: > 5
-	kineticValidationFrequency = 60
+	kineticValidationFrequency = 120
 	#.
 	#multiplier used for calculating exhaustion from speed when a crank is turned.
 	#Range: 0.0 ~ 1.0
@@ -122,7 +122,7 @@
 		#.
 		#Game ticks between Fans checking for anything blocking their air flow.
 		#Range: > 10
-		fanBlockCheckRate = 30
+		fanBlockCheckRate = 60
 		#.
 		#Game ticks required for a Fan-based processing recipe to take effect.
 		#Range: > 0

@@ -1,4 +1,26 @@
 ## Changelog 2.5.0
 
+### Added
+- Starlight (Fabric, server-side)
+- Noisium (server-side)
+- Structure Layout Optimizer (server-side)
+- Async Locator (server-side)
+- Alternate Current (server-side)
+- Let Me Despawn (server-side)
+- Almanac (library, server-side)
+- Resourceful Config (library, server-side)
+- TT20 (TPS Fixer) (server-side)
+- Dimensional Threading Reforked (server-side)
+- ImmediatelyFast (client-side)
+- AsyncParticles (client-side)
+
 ### Changed
 - Disabled `assign-groups-by-permissions` in `config/tab/config.yml` (TAB server configuration override). TAB now takes player groups from the permission plugin instead of permission nodes
+- Enabled `prevent-moving-into-unloaded-chunks`, `breeding-cap` and `monster-spawners.enforce-mobcap` in `config/servercore/config.yml`
+- Lowered Hybrid Aquatic mob caps in ServerCore to 10 for fish, 6 for river fish and 4 each for sharks, crustaceans, critters and minions
+- Increased the Hybrid Aquatic mammal spawn interval to 200 ticks in ServerCore
+- Disabled debug file logging in `config/bluemap/core.conf`
+- Set `player-render-limit` to `1` in `config/bluemap/plugin.conf` to pause map tile rendering while players are online
+- Enabled `bulkCutting` and `bulkPressing` in `config/create-server.toml`
+- Increased `kineticValidationFrequency` to `120` and `fanBlockCheckRate` to `60` in `config/create-server.toml`
+- Enabled `mixin.perf.blast_search_trees.force`, `mixin.perf.faster_item_rendering`, `mixin.perf.dynamic_entity_renderers`, `mixin.perf.deduplicate_location` and `mixin.perf.ingredient_item_deduplication` in `config/modernfix-mixins.properties`

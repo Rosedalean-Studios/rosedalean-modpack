@@ -122,6 +122,15 @@
         },
         "athena-ctm": {
             "side": "BOTH"
+        },
+        "starlight": {
+            "side": "SERVER"
+        },
+        "resourceful-config": {
+            "side": "SERVER"
+        },
+        "almanac": {
+            "side": "SERVER"
         }
     },
     "publish": {

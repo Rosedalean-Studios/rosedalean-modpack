@@ -6,7 +6,7 @@ features:
   # Stops the server from loading spawn chunks.
   disable-spawn-chunks: false
   # Prevents lagspikes caused by players moving into unloaded chunks.
-  prevent-moving-into-unloaded-chunks: false
+  prevent-moving-into-unloaded-chunks: true
   # The amount of ticks between auto-saves when /save-on is active.
   autosave-interval: 6000
   # The fraction that decides the chance of experience orbs being able to merge with each other. (1 = 100%, 40 = 2.5%)
@@ -64,7 +64,7 @@ dynamic:
 # A special mobcap that only affects the breeding of animals and villagers.
 breeding-cap:
   # Enables breeding caps.
-  enabled: false
+  enabled: true
   # The breeding cap for villagers.
   # ► limit = The limit of mobs of the same type within range. Setting this to negative will disable the breeding cap.
   # ► range = The range it will check for entities of the same type.
@@ -97,7 +97,7 @@ mob-spawning:
 
   # Mobcap settings for mobs spawned from monster spawners.
   monster-spawners:
-    enforce-mobcap: false
+    enforce-mobcap: true
     additional-capacity: 32
 
   # A list of mob categories with their respective mobcap and spawn interval.
@@ -142,11 +142,11 @@ mob-spawning:
       spawn-interval: 10
 
     - category: 'HYBRID_AQUATIC_FISH'
-      mobcap: 16
+      mobcap: 10
       spawn-interval: 200
 
     - category: 'HYBRID_AQUATIC_RIVER_FISH'
-      mobcap: 10
+      mobcap: 6
       spawn-interval: 200
 
     - category: 'HYBRID_AQUATIC_CEPHALOPOD'
@@ -158,15 +158,15 @@ mob-spawning:
       spawn-interval: 200
 
     - category: 'HYBRID_AQUATIC_SHARK'
-      mobcap: 6
+      mobcap: 4
       spawn-interval: 400
 
     - category: 'HYBRID_AQUATIC_CRUSTACEAN'
-      mobcap: 6
+      mobcap: 4
       spawn-interval: 200
 
     - category: 'HYBRID_AQUATIC_CRITTER'
-      mobcap: 6
+      mobcap: 4
       spawn-interval: 200
 
     - category: 'HYBRID_AQUATIC_MINIBOSS'
@@ -174,12 +174,12 @@ mob-spawning:
       spawn-interval: 400
 
     - category: 'HYBRID_AQUATIC_MINION'
-      mobcap: 8
+      mobcap: 4
       spawn-interval: 400
 
     - category: 'HYBRID_AQUATIC_MAMMAL'
       mobcap: 2
-      spawn-interval: 100
+      spawn-interval: 200
 
 
 # Settings for commands and their formatting.

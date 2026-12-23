@@ -88,6 +88,93 @@
             ]
         },
         {
+            "pakku_id": "e6NDPoUf5F5qdqfc",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "almanac"
+            },
+            "name": {
+                "modrinth": "Almanac"
+            },
+            "id": {
+                "modrinth": "Gi02250Z"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "almanac-fabric-1.20.1-1.26.11.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/jrx4zGVm/almanac-fabric-1.20.1-1.26.11.1.jar",
+                    "id": "jrx4zGVm",
+                    "parent_id": "Gi02250Z",
+                    "hashes": {
+                        "sha512": "5f65376d0dbee1c293c152aa77cac9edc7132b1b435d004d02001da13c2accfe6f07d3d83f04c1b843ab95b88984d6825310658185cfd65f826668a4955e4871",
+                        "sha1": "bec2ff989d20f48fb343f7096e038fd21183e22c"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 413626,
+                    "date_published": "2026-11-03T08:38:32.273215Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "XfW5zaNr2zXCDJTr",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "alternate-current"
+            },
+            "name": {
+                "modrinth": "Alternate Current"
+            },
+            "id": {
+                "modrinth": "r0v8vy1s"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "alternate-current-mc1.20-1.9.0.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/ckuIQWvo/alternate-current-mc1.20-1.9.0.jar",
+                    "id": "ckuIQWvo",
+                    "parent_id": "r0v8vy1s",
+                    "hashes": {
+                        "sha512": "9818c421ccd24f46d74985c17e4c04165abe68f8491f9afa73317651c162586c800f4ca073401623bab2e8bf6316d7fc4c7ac1d66ad6f0887f1775da7a5e6ccd",
+                        "sha1": "f09b6c60556ca329b82d4bdb965dd4f574c0e1e3"
+                    },
+                    "required_dependencies": [],
+                    "size": 51875,
+                    "date_published": "2024-08-26T14:07:14.457992Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "N5NhpOe86u1VWWKS",
             "pakku_links": [
                 "aEw1pnCK67KumHLV",
@@ -431,6 +518,88 @@
                     ],
                     "size": 960096,
                     "date_published": "2026-04-05T16:46:08.486115Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "4mTLZIf6zILEhyHh",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "async-locator"
+            },
+            "name": {
+                "modrinth": "Async Locator"
+            },
+            "id": {
+                "modrinth": "rkN8aqci"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "async-locator-fabric-1.20-1.3.0.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/rkN8aqci/versions/xXhZI4u3/async-locator-fabric-1.20-1.3.0.jar",
+                    "id": "xXhZI4u3",
+                    "parent_id": "rkN8aqci",
+                    "hashes": {
+                        "sha512": "36f982e4dc065d79ebbb43527dcb406b4b8e9f5f3ac6041dad8787719219ca26639364cc518d07720bbc8fa9d283de31c909b0d4598d2f4807893abc3ad977fa",
+                        "sha1": "9bd8650056dd2dbbc64c4842f4dc9b9391ee8bf9"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 279100,
+                    "date_published": "2023-06-22T18:22:30.092592Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "SilRmZPH2NRM5Gm7",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "asyncparticles"
+            },
+            "name": {
+                "modrinth": "AsyncParticles"
+            },
+            "id": {
+                "modrinth": "c3onkd5k"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "AsyncParticles-20.1.5.1-alpha.1+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/kAv1HKdv/AsyncParticles-20.1.5.1-alpha.1+1.20.1.jar",
+                    "id": "kAv1HKdv",
+                    "parent_id": "c3onkd5k",
+                    "hashes": {
+                        "sha512": "2924c77c7e1f93a8cbc0a37a806e86fd21f9d92a8741215c7ba006b65bf90be19195be950db5ce255f670495b17fbba111147515427dafff054c8af612bc3ca9",
+                        "sha1": "65d27001c64d6791952781f4a3a4cfe4e68e8b3d"
+                    },
+                    "required_dependencies": [],
+                    "size": 2708850,
+                    "date_published": "2026-12-16T13:14:21.711434Z"
                 }
             ]
         },
@@ -4043,6 +4212,43 @@
             ]
         },
         {
+            "pakku_id": "flnOqGER69vLXIGS",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "dimthreads"
+            },
+            "name": {
+                "modrinth": "Dimensional Threading Reforked"
+            },
+            "id": {
+                "modrinth": "V92cR3aK"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "dimthread-FABRIC-mc1.20.1-v1.2.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/V92cR3aK/versions/8NPmVt9m/dimthread-FABRIC-mc1.20.1-v1.2.1.jar",
+                    "id": "8NPmVt9m",
+                    "parent_id": "V92cR3aK",
+                    "hashes": {
+                        "sha512": "9a45063d4e492e4e189fe6d318d91df7dbefac538d0b01d6beb29f7550ce4e2f21e951201d0566759d93efd9070c276ff1e4c811105a82aa89b322ab8868da98",
+                        "sha1": "81ab8474156c07e339cd90221b7ddcd37cb12d8d"
+                    },
+                    "required_dependencies": [],
+                    "size": 286979,
+                    "date_published": "2024-11-26T08:07:10.692879Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "bi2ZQrcNoEM7hfbo",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -6186,6 +6392,48 @@
             ]
         },
         {
+            "pakku_id": "KTymbuuORO5M40PJ",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "immediatelyfast"
+            },
+            "name": {
+                "modrinth": "ImmediatelyFast"
+            },
+            "id": {
+                "modrinth": "5ZwdcRci"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/Idc4tXPI/ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
+                    "id": "Idc4tXPI",
+                    "parent_id": "5ZwdcRci",
+                    "hashes": {
+                        "sha512": "a8b7c254569a144474cae63b44a174905a13f3d5774c078d39ee58e15ba89abf011f26637a17dd7345c2200417809ba39d20f1e08bb995d7a568d3a7ac3294a8",
+                        "sha1": "5828fb11141fb1a0c1372b49a95c80945f4345de"
+                    },
+                    "required_dependencies": [],
+                    "size": 348868,
+                    "date_published": "2026-12-14T18:34:26.445158Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "8hxgqjQJksjG9C10",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -7063,6 +7311,51 @@
                     ],
                     "size": 46694,
                     "date_published": "2023-06-28T05:09:45.146293Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "NLSMXz4aaxEuqgYS",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol",
+                "e6NDPoUf5F5qdqfc"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "lmd"
+            },
+            "name": {
+                "modrinth": "Let Me Despawn"
+            },
+            "id": {
+                "modrinth": "vE2FN5qn"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "letmedespawn-fabric-1.20.1-1.26.11.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/hJ3xr3m1/letmedespawn-fabric-1.20.1-1.26.11.1.jar",
+                    "id": "hJ3xr3m1",
+                    "parent_id": "vE2FN5qn",
+                    "hashes": {
+                        "sha512": "cc7bcf05bc5fc3a8967327ac9c62fb7ad74de2a935c6eb3c8f220d96ef9cc8e94a0b5c2cc3dc7616cc5e6a92b536cd9317736d7813f4a01fe0df9c1bf6666e90",
+                        "sha1": "7a58605a4d3400496cb841f7eb46150109b02aba"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "Gi02250Z"
+                    ],
+                    "size": 27175,
+                    "date_published": "2026-11-03T08:38:37.998904Z"
                 }
             ]
         },
@@ -8400,6 +8693,45 @@
             ]
         },
         {
+            "pakku_id": "lmjq4MMBh9wNrgfT",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "noisium"
+            },
+            "name": {
+                "modrinth": "Noisium"
+            },
+            "id": {
+                "modrinth": "KuNKN7d2"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "noisium-fabric-2.3.0+mc1.20-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/erSJnRcq/noisium-fabric-2.3.0+mc1.20-1.20.1.jar",
+                    "id": "erSJnRcq",
+                    "parent_id": "KuNKN7d2",
+                    "hashes": {
+                        "sha512": "f0abcdac514bd2b4eb6af3529eeb9980a6fef534d31244879acb291a9943151aeb34f372bf98ae01f6191870bf95e1c0bc36d522433353a1090b96e7ac03c417",
+                        "sha1": "be85535cf1efe82bd8c41bcf851becaad498a598"
+                    },
+                    "required_dependencies": [],
+                    "size": 214902,
+                    "date_published": "2024-08-21T17:24:09.232362Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "B8aKEIa9pP2kCLb2",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -9074,6 +9406,44 @@
                     "required_dependencies": [],
                     "size": 12410,
                     "date_published": "2024-12-06T00:28:33.093070Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "jr0XNsA1D6IcsCRz",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "resourceful-config"
+            },
+            "name": {
+                "modrinth": "Resourceful Config"
+            },
+            "id": {
+                "modrinth": "M1953qlQ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/2gStMKhM/resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+                    "id": "2gStMKhM",
+                    "parent_id": "M1953qlQ",
+                    "hashes": {
+                        "sha512": "858a1730846637c42333793d8531ef98574bfff343703e2d8637d4bc8a4ed35e1fcab2bb67e263277165e3469fcb8dfe77acae7d91512b26e9fec5157e51d9ec",
+                        "sha1": "d351fd7247c8adc0fe41d6b3a04bf869fdf4ddbc"
+                    },
+                    "required_dependencies": [],
+                    "size": 135078,
+                    "date_published": "2025-02-23T03:13:57.303255Z"
                 }
             ]
         },
@@ -10174,6 +10544,48 @@
             ]
         },
         {
+            "pakku_id": "d2Dg8mTxCZvb9BwF",
+            "pakku_links": [
+                "jr0XNsA1D6IcsCRz"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "structure-layout-optimizer"
+            },
+            "name": {
+                "modrinth": "Structure Layout Optimizer"
+            },
+            "id": {
+                "modrinth": "ayPU0OHc"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "structure_layout_optimizer-fabric-1.0.12.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/HFbfsv2C/structure_layout_optimizer-fabric-1.0.12.jar",
+                    "id": "HFbfsv2C",
+                    "parent_id": "ayPU0OHc",
+                    "hashes": {
+                        "sha512": "e2bdeb0d3e43001c1ee478113770fc2174b0c46d9ecbe7520bb2dcaf478d50e32dd75b45cf2afc4abdf92805a0b3b609d818f4b2898b853a07d65b92482cfae4",
+                        "sha1": "dfea8dc548316a9cf61bbf87401c8ff01e1d629a"
+                    },
+                    "required_dependencies": [
+                        "M1953qlQ"
+                    ],
+                    "size": 94933,
+                    "date_published": "2026-11-14T21:40:07.177663Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "HjINvUJ92xhSOh1R",
             "type": "MOD",
             "side": "BOTH",
@@ -10441,6 +10853,48 @@
                     "required_dependencies": [],
                     "size": 4024457,
                     "date_published": "2026-02-21T17:28:58.000984Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "jLqjD30rB8JpJLIm",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "tt20"
+            },
+            "name": {
+                "modrinth": "TT20 (TPS Fixer)"
+            },
+            "id": {
+                "modrinth": "YS3ZignI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tt20-0.9.4+mc1.20.1-fabric.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YS3ZignI/versions/rVZJXe2C/tt20-0.9.4+mc1.20.1-fabric.jar",
+                    "id": "rVZJXe2C",
+                    "parent_id": "YS3ZignI",
+                    "hashes": {
+                        "sha512": "d3cc015b5844be32c9bf7cd7f145e70e6a8570116df734d08366845285d1ad8d92cb4670545915b7a9a31af6756ad07e19ffd933a316b00f5b10ab9973ea224a",
+                        "sha1": "6ee4f92685208e2ade2bdc0e229f9eea2ce361c4"
+                    },
+                    "required_dependencies": [],
+                    "size": 54847,
+                    "date_published": "2026-12-22T17:27:57.026999Z"
                 }
             ]
         },
