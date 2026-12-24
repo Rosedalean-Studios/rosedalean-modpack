@@ -8,7 +8,7 @@ features:
   # Prevents lagspikes caused by players moving into unloaded chunks.
   prevent-moving-into-unloaded-chunks: true
   # The amount of ticks between auto-saves when /save-on is active.
-  autosave-interval: 6000
+  autosave-interval: 12000
   # The fraction that decides the chance of experience orbs being able to merge with each other. (1 = 100%, 40 = 2.5%)
   # Note that just like in vanilla, experience orbs will still need to be of the same size to actually merge.
   xp-merge-fraction: 8
@@ -49,14 +49,14 @@ dynamic:
       interval: 15
 
     - setting: 'SIMULATION_DISTANCE'
-      max: 8
+      max: 6
       min: 4
       increment: 1
       interval: 15
 
     - setting: 'VIEW_DISTANCE'
-      max: 10
-      min: 8
+      max: 8
+      min: 6
       increment: 1
       interval: 150
 
@@ -134,8 +134,8 @@ mob-spawning:
       spawn-interval: 400
 
     - category: 'FRIENDSANDFOES_GLARES'
-      mobcap: 10
-      spawn-interval: 10
+      mobcap: 4
+      spawn-interval: 200
 
     - category: 'FRIENDSANDFOES_RASCALS'
       mobcap: 1
@@ -246,6 +246,15 @@ activation-range:
   #   - Typeof class matching   |   Uses the 'typeof:' prefix.          |  'typeof:monster' matches all monsters.
   # ► Available typeof classes: mob, monster, raider, neutral, ambient, animal, water_animal, flying_animal, flying_monster, villager, projectile.
   custom-activation-types:
+    - name: 'bclib-chair'
+      activation-range: 6
+      tick-interval: 60
+      wakeup-interval: -1
+      extra-height-up: false
+      extra-height-down: false
+      entity-matcher:
+        - 'bclib:chair'
+
     - name: 'raider'
       activation-range: 48
       tick-interval: 20
