@@ -1,6 +1,7 @@
 ## Changelog 2.6.0
 
 ### Added
+- Concurrent Chunk Management Engine (C2ME, server-side)
 - Pack Analytics
 - Resource Dimension (server-side)
 - SculkProtect (server-side)
@@ -52,6 +53,9 @@
 - Disabled `show_fps` by default in `config/defaultoptions/extra/config/sodium-extra-options.json` (Sodium Extra)
 - Changed LOD Server Support from server-only to both client and server
 - Added `config/defaultoptions/extra/config/voxy-config.json` client override setting default Voxy render distance to 128 chunks (`section_render_distance: 4.0`)
+- Added `config/defaultoptions/extra/config/moreculling.toml` client override setting More Culling leaf culling mode to `DEPTH` (depth 2)
+- Enabled `mixin.perf.deduplicate_climate_parameters` in `config/modernfix-mixins.properties`
+- Added `config/c2me.toml` server configuration override with `[ioSystem] async = false` and `useEndBiomeCache = false`
 
 ### Removed
 - bad packets
@@ -59,7 +63,9 @@
 - Cardinal Components API
 - Carpet-Fixes
 - Data Anchor
+- Dimensional Threading Reforked (server-side)
 - Faux Custom Entity Data
+- LazyDFU
 - No Creeper Griefing (server-side)
 - PneumonoCore
 - Yet Another World Protector (server-side)

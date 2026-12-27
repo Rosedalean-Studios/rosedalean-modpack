@@ -2662,6 +2662,43 @@
             ]
         },
         {
+            "pakku_id": "A6SeoAncywj4KZCI",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "c2me-fabric"
+            },
+            "name": {
+                "modrinth": "Concurrent Chunk Management Engine (Fabric)"
+            },
+            "id": {
+                "modrinth": "VSNURh3q"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "c2me-fabric-mc1.20.1-0.2.0+alpha.11.18.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/fyt7FtgA/c2me-fabric-mc1.20.1-0.2.0+alpha.11.18.jar",
+                    "id": "fyt7FtgA",
+                    "parent_id": "VSNURh3q",
+                    "hashes": {
+                        "sha512": "5068a570cde47f105ec17bde14d0004c5f5d3f73b89d8e23a8ac5955a35f4a0dc59ff1d9e0626bfb29e04a7329dc0e9e089f41d637aff6843a6cd43d0573ece9",
+                        "sha1": "ffeeafb265d7f0914e9b96ab70a1181d3642773a"
+                    },
+                    "required_dependencies": [],
+                    "size": 1426510,
+                    "date_published": "2026-05-22T09:57:05.137356Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ByMAac9n6wiE1DUv",
             "type": "MOD",
             "side": "BOTH",
@@ -4070,43 +4107,6 @@
                     ],
                     "size": 167185,
                     "date_published": "2024-11-18T23:22:32.228084Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "flnOqGER69vLXIGS",
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "dimthreads"
-            },
-            "name": {
-                "modrinth": "Dimensional Threading Reforked"
-            },
-            "id": {
-                "modrinth": "V92cR3aK"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "dimthread-FABRIC-mc1.20.1-v1.2.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/V92cR3aK/versions/8NPmVt9m/dimthread-FABRIC-mc1.20.1-v1.2.1.jar",
-                    "id": "8NPmVt9m",
-                    "parent_id": "V92cR3aK",
-                    "hashes": {
-                        "sha512": "9a45063d4e492e4e189fe6d318d91df7dbefac538d0b01d6beb29f7550ce4e2f21e951201d0566759d93efd9070c276ff1e4c811105a82aa89b322ab8868da98",
-                        "sha1": "81ab8474156c07e339cd90221b7ddcd37cb12d8d"
-                    },
-                    "required_dependencies": [],
-                    "size": 286979,
-                    "date_published": "2024-11-26T08:07:10.692879Z"
                 }
             ]
         },
@@ -6917,7 +6917,7 @@
                 "iEv2kdXf9djUrhol"
             ],
             "type": "MOD",
-            "side": "SERVER",
+            "side": "BOTH",
             "slug": {
                 "modrinth": "lod-server-support"
             },
@@ -7038,54 +7038,6 @@
                     ],
                     "size": 73012,
                     "date_published": "2025-11-12T06:12:02.246942Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "xD7vwkhPYaxU4F9e",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "lazydfu"
-            },
-            "name": {
-                "modrinth": "LazyDFU"
-            },
-            "id": {
-                "modrinth": "hvFnDODi"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "lazydfu-0.1.3.jar",
-                    "mc_versions": [
-                        "1.19",
-                        "1.19.1",
-                        "1.19.2",
-                        "1.19.3",
-                        "1.19.4",
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hvFnDODi/versions/0.1.3/lazydfu-0.1.3.jar",
-                    "id": "4SHylIO9",
-                    "parent_id": "hvFnDODi",
-                    "hashes": {
-                        "sha512": "dc3766352c645f6da92b13000dffa80584ee58093c925c2154eb3c125a2b2f9a3af298202e2658b039c6ee41e81ca9a2e9d4b942561f7085239dd4421e0cce0a",
-                        "sha1": "0dfa8b03ed408fb7fdada29e01cfebba02af1049"
-                    },
-                    "required_dependencies": [],
-                    "size": 14531,
-                    "date_published": "2022-06-08T01:13:20.410914Z"
                 }
             ]
         },
@@ -12700,6 +12652,8 @@
             "id": {
                 "modrinth": "fxxUqruK"
             },
+            "update_strategy": "NONE",
+            "subpath": "roxy",
             "files": [
                 {
                     "type": "modrinth",
