@@ -21,9 +21,6 @@
         "block-runner": {
             "side": "BOTH"
         },
-        "cardinal-components-api": {
-            "side": "BOTH"
-        },
         "carpet": {
             "side": "BOTH"
         },
@@ -112,9 +109,6 @@
             "side": "BOTH"
         },
         "syrup-library": {
-            "side": "BOTH"
-        },
-        "biolith": {
             "side": "BOTH"
         },
         "indium": {

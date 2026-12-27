@@ -3,7 +3,42 @@
 ### Added
 - Pack Analytics
 - Resource Dimension (server-side)
+- SculkProtect (server-side)
 - Voice Chat Interaction (server-side)
+
+### Updated
+- 3D Skin Layers (client-side) from 1.11.4 to 1.12.0
+- [EMF] Entity Model Features (client-side) from 3.3.15 to 3.3.17
+- [ETF] Entity Texture Features (client-side) from 7.2.8 to 7.2.11
+- AsyncParticles (client-side) from 20.1.5.1-alpha.1 to 20.1.5.1-alpha.2
+- Axiom (server-side) from 6.2.0 to 6.2.1
+- BetterEnd from 4.0.14 to 4.0.15
+- Carry On from 2.1.2.7 to 2.1.6
+- Cerulean (server-side) from 1.0.0 to 2.0.0
+- Chat Animation [Smooth Chat] (client-side) from 1.3.5 to 1.3.6
+- Cloth Config API from 11.1.136 to 11.1.165
+- Collective from 8.88 to 9.8
+- Colorful Armor Bar (client-side) from 1.1.3 to 2.0.0
+- Create Railways Navigator from 0.10.1-beta to 0.10.2-beta
+- DragonLib from 3.1.0-beta.2 to 3.1.1
+- FancyMenu (client-side) from 3.11.1 to 3.11.2
+- Fresh Animations (resource pack, client-side) from 1.11.2 to 1.11.3
+- Friends&Foes (Fabric/Quilt) from 5.0.6 to 5.0.9
+- Immersive Paintings from 0.6.13 to 0.6.14
+- Ixeris (client-side) from 4.6.11 to 4.7.1
+- MapFrontiers (server-side) from 3.0.0-beta.14 to 3.0.0-beta.17
+- MNS - Moog's Nether Structures from 3.1.0 to 3.2.0
+- Moog's Structure Lib from 4.1.0 to 4.1.1
+- Moonlight Lib from 2.16.39 to 2.16.41
+- Simple Voice Chat from 2.6.27 to 2.6.28
+- Solas Shader (shader, client-side) from V3.9 to V3.10
+- Syrup Essentials from 0.7.1 to 0.7.2
+- Syrup Library from 0.7.2 to 0.8.0
+- Timber Frames from 3.0.0 to 3.1.1
+- TxniLib from 1.0.24 to 2.1.0
+- Vanilla Permissions (server-side) from 0.3.5 to 0.4.0
+- Via Romana: Infrastructure-Driven Fast Travel from 2.2.3 to 3.0.1
+- Wool Tweaks (server-side) from 4.1 to 4.2
 
 ### Changed
 - Increased the ServerCore autosave interval from 6000 to 12000 ticks
@@ -14,6 +49,12 @@
 - Added `config/vcinteraction/vcinteraction.properties` configuration override for Voice Chat Interaction with group voice vibrations enabled
 
 ### Removed
+- bad packets
+- Biolith
+- Cardinal Components API
 - Carpet-Fixes
+- Data Anchor
+- Faux Custom Entity Data
 - No Creeper Griefing (server-side)
+- PneumonoCore
 - Yet Another World Protector (server-side)
