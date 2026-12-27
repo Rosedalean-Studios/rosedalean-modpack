@@ -1859,47 +1859,6 @@
             ]
         },
         {
-            "pakku_id": "GHWeyai4S82E72v1",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "carpet-fixes"
-            },
-            "name": {
-                "modrinth": "Carpet-Fixes"
-            },
-            "id": {
-                "modrinth": "7Jaxgqip"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "carpet-fixes-1.20-1.16.1.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/7Jaxgqip/versions/NBCnBGZj/carpet-fixes-1.20-1.16.1.jar",
-                    "id": "NBCnBGZj",
-                    "parent_id": "7Jaxgqip",
-                    "hashes": {
-                        "sha512": "6f3bb939ae660d7b85b3d258f7fe1431792d10f20d14d67b37130cd44fcb70cb6fbf6a51953cd6ab3f29699dd6073b8174baa08c044ac8b9a26d0f2fe88033a6",
-                        "sha1": "0e4f0f766ffbb059f8992e63987975f111e45780"
-                    },
-                    "required_dependencies": [
-                        "TQTTVgYE"
-                    ],
-                    "size": 630264,
-                    "date_published": "2023-07-09T20:01:37.689772Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "AeqOF2NjV1Lvq8gC",
             "type": "MOD",
             "side": "BOTH",
@@ -8656,43 +8615,6 @@
             ]
         },
         {
-            "pakku_id": "utJJyDxWsppRSUMi",
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "nocreepergriefing"
-            },
-            "name": {
-                "modrinth": "No Creeper Griefing"
-            },
-            "id": {
-                "modrinth": "m8W6AftV"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "NoCreeperGriefing-1.2-1.20.1-SNAPSHOT.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/m8W6AftV/versions/aOXDeWkK/NoCreeperGriefing-1.2-1.20.1-SNAPSHOT.jar",
-                    "id": "aOXDeWkK",
-                    "parent_id": "m8W6AftV",
-                    "hashes": {
-                        "sha512": "48cc1d71819a10856578bc265881ced751e416b7fceddc7e1bc3702bb2fa9886afd3a827949f0dc36ef8c0b484725a33e118e65abf59c05a2194ca87444e578e",
-                        "sha1": "15df2defe882518b9fe901e6675b0cb49824ecfb"
-                    },
-                    "required_dependencies": [],
-                    "size": 7224,
-                    "date_published": "2025-09-05T15:49:42.902361Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "lmjq4MMBh9wNrgfT",
             "type": "MOD",
             "side": "SERVER",
@@ -8856,6 +8778,50 @@
                     ],
                     "size": 475232,
                     "date_published": "2024-08-19T06:49:02.778501Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "2nll3Qu3vGj2IeAA",
+            "pakku_links": [
+                "G7Lae8xXiW4Tm9Z9",
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "pack-analytics"
+            },
+            "name": {
+                "modrinth": "Pack Analytics"
+            },
+            "id": {
+                "modrinth": "4ZsHhmN9"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "packanalytics-2.1.0+1.20.1-fabric.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/4ZsHhmN9/versions/nXebSne5/packanalytics-2.1.0+1.20.1-fabric.jar",
+                    "id": "nXebSne5",
+                    "parent_id": "4ZsHhmN9",
+                    "hashes": {
+                        "sha512": "c9b4692f437c22d87b4d8f6411dd1dbb1af2330cf7a86b1a8efefe5eedc009fb1144d4a55b1e48a2109e1a55141640f67c05841318fdc62f61d5077ebd0ac0f4",
+                        "sha1": "a2d9e9226edccd82f496917e793387588783e318"
+                    },
+                    "required_dependencies": [
+                        "vBbPDuOs",
+                        "P7dR8mSH"
+                    ],
+                    "size": 40461,
+                    "date_published": "2026-12-21T23:22:46.553010Z"
                 }
             ]
         },
@@ -11512,6 +11478,49 @@
             ]
         },
         {
+            "pakku_id": "WV8FbBP5CSRXXTUe",
+            "pakku_links": [
+                "GWTGWnxq2X6xFZAP"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "voice-chat-interaction"
+            },
+            "name": {
+                "modrinth": "Voice Chat Interaction"
+            },
+            "id": {
+                "modrinth": "qsSP2ZZ0"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "vcinteraction-fabric-1.20.1-1.0.6.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/qsSP2ZZ0/versions/LX0uNyw4/vcinteraction-fabric-1.20.1-1.0.6.jar",
+                    "id": "LX0uNyw4",
+                    "parent_id": "qsSP2ZZ0",
+                    "hashes": {
+                        "sha512": "aaf799e4a0ab02f907538b5afb762b161d581904d98d41e9dc166005eab89dc5b0a489b5fe29c12f7e2285daec7ba2329711a7104a6a2d712d3a9fb25a0aaaf8",
+                        "sha1": "f730f28d2978e9fc0e240d8182295732d49a1e10"
+                    },
+                    "required_dependencies": [
+                        "9eGKb6K1"
+                    ],
+                    "size": 404186,
+                    "date_published": "2023-12-26T09:54:33.956702Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Msn7EeM7ZfUePKNB",
             "pakku_links": [
                 "f5qqhCy827m6YDuk"
@@ -12129,48 +12138,6 @@
                     ],
                     "size": 307196,
                     "date_published": "2023-09-26T04:52:38.721036Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "1SDqCk7WWGJHSiWI",
-            "pakku_links": [
-                "4IKbtmUGqNd8YSKL"
-            ],
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "yawp"
-            },
-            "name": {
-                "modrinth": "Yet Another World Protector"
-            },
-            "id": {
-                "modrinth": "py6EMmAJ"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "yawp-1.20.1-fabric-0.6.3-beta1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/py6EMmAJ/versions/4HuYF8X5/yawp-1.20.1-fabric-0.6.3-beta1.jar",
-                    "id": "4HuYF8X5",
-                    "parent_id": "py6EMmAJ",
-                    "hashes": {
-                        "sha512": "e77fd39152dcb28e59f8c34aa1a85fae07dca3d5fe7fc1994ef220709b6db5e79493614d9510f20e17a940a2a79ea5613070b6f599a0e466e95200ef27ba839c",
-                        "sha1": "bfc54ce165fd717fd3f6798a7d44400379e5a718"
-                    },
-                    "required_dependencies": [
-                        "ohNO6lps"
-                    ],
-                    "size": 780098,
-                    "date_published": "2025-12-22T20:24:06.940904Z"
                 }
             ]
         },

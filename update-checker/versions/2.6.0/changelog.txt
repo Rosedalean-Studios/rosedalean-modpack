@@ -1,4 +1,9 @@
-## Changelog 2.5.1
+## Changelog 2.6.0
+
+### Added
+- Pack Analytics
+- Resource Dimension (server-side)
+- Voice Chat Interaction (server-side)
 
 ### Changed
 - Increased the ServerCore autosave interval from 6000 to 12000 ticks
@@ -6,3 +11,9 @@
 - Set the dynamic view distance in ServerCore to 6 to 8 chunks
 - Lowered the Friends&Foes glare mob cap from 10 to 4 and increased the spawn interval from 10 to 200 ticks in ServerCore
 - Added a ServerCore activation rule for `bclib:chair` with a range of 6 blocks, a tick interval of 60 ticks and no periodic wakeups
+- Added `config/vcinteraction/vcinteraction.properties` configuration override for Voice Chat Interaction with group voice vibrations enabled
+
+### Removed
+- Carpet-Fixes
+- No Creeper Griefing (server-side)
+- Yet Another World Protector (server-side)
