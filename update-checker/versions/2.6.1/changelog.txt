@@ -1,0 +1,5 @@
+## Changelog 2.6.1
+
+### Changed
+- Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
+- Added `config/lss-server-config.json` server configuration override disabling LSS chunk generation and lowering LOD distance, disk reader threads, bandwidth, and queue limits

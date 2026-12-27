@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "lodDistanceChunks": 128,
+  "bytesPerSecondLimitPerPlayer": 2097152,
+  "diskReaderThreads": 2,
+  "sendQueueLimitPerPlayer": 512,
+  "bytesPerSecondLimitGlobal": 10485760,
+  "enableChunkGeneration": false,
+  "generationConcurrencyLimitGlobal": 2,
+  "generationTimeoutSeconds": 60,
+  "dirtyBroadcastIntervalSeconds": 30,
+  "syncOnLoadConcurrencyLimitPerPlayer": 16,
+  "generationConcurrencyLimitPerPlayer": 1,
+  "perDimensionTimestampCacheSizeMB": 32
+}
