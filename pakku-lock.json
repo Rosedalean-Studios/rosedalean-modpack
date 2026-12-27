@@ -9412,6 +9412,43 @@
             ]
         },
         {
+            "pakku_id": "819lnL0Ih3aXogRf",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "roxy"
+            },
+            "name": {
+                "modrinth": "Roxy"
+            },
+            "id": {
+                "modrinth": "Ap78bKTp"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "roxy-1.20.1-Fabric-0.5.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Ap78bKTp/versions/vgdetTuu/roxy-1.20.1-Fabric-0.5.1.jar",
+                    "id": "vgdetTuu",
+                    "parent_id": "Ap78bKTp",
+                    "hashes": {
+                        "sha512": "40ee31714e5a4dc4a08492d1bced908d2f68ad72d91f7d355804946d935b603f1940c6a5983e5656932ef2d2eafb0b6ea9f25e6ec25b4654cbd37f3918aa9503",
+                        "sha1": "c53b30a98598a2d817f469f6aca630f9c09c8522"
+                    },
+                    "required_dependencies": [],
+                    "size": 6011606,
+                    "date_published": "2026-12-27T00:15:25.459029Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "4MG0LIDCGvY0NQ8z",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -12643,6 +12680,50 @@
                     "required_dependencies": [],
                     "size": 3082974,
                     "date_published": "2023-09-05T08:02:46.547456Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "swmSz9a6bqezW8yo",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol",
+                "kJL9SZJKL75RUegi"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "voxy"
+            },
+            "name": {
+                "modrinth": "voxy"
+            },
+            "id": {
+                "modrinth": "fxxUqruK"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "voxy-0.2.16-beta+1.21.11.jar",
+                    "mc_versions": [
+                        "1.21.11"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta+1.21.11.jar",
+                    "id": "H3w2nVdU",
+                    "parent_id": "fxxUqruK",
+                    "hashes": {
+                        "sha512": "d5159e2e745a9c50f16c67c54303b8a991dc5a1954e5cd7edc235c6f24ad2a045cb493e128717ed4e97352366ae83b03b3d73815342421e631c2a8995c48cccb",
+                        "sha1": "280a55279e0860d29146d908cd8a0246a12e2537"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "AANobbMI"
+                    ],
+                    "size": 12620254,
+                    "date_published": "2026-05-25T07:56:28.268997Z"
                 }
             ]
         }

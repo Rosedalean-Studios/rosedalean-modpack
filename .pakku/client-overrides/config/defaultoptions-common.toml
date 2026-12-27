@@ -13,7 +13,7 @@ defaultResourcePacks = [
     "file/LowOnFire v26.2§8.zip", 
     "file/Clean Connected Glass [1.20-26.x].zip", 
     "file/FA+Player-v1.1.zip", 
-    "file/FreshAnimations_v1.11.2_1.20+.zip"
+    "file/FreshAnimations_v1.11.3_1.20+.zip"
  ]
 
 # Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?

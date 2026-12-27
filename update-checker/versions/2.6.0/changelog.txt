@@ -47,6 +47,11 @@
 - Lowered the Friends&Foes glare mob cap from 10 to 4 and increased the spawn interval from 10 to 200 ticks in ServerCore
 - Added a ServerCore activation rule for `bclib:chair` with a range of 6 blocks, a tick interval of 60 ticks and no periodic wakeups
 - Added `config/vcinteraction/vcinteraction.properties` configuration override for Voice Chat Interaction with group voice vibrations enabled
+- Added `config/defaultoptions/options.txt` client override setting default render distance to 8 chunks and simulation distance to 6 chunks
+- Updated the default Fresh Animations resource pack entry in `config/defaultoptions-common.toml` to `FreshAnimations_v1.11.3_1.20+.zip`
+- Disabled `show_fps` by default in `config/defaultoptions/extra/config/sodium-extra-options.json` (Sodium Extra)
+- Changed LOD Server Support from server-only to both client and server
+- Added `config/defaultoptions/extra/config/voxy-config.json` client override setting default Voxy render distance to 128 chunks (`section_render_distance: 4.0`)
 
 ### Removed
 - bad packets

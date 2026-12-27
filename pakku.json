@@ -125,6 +125,13 @@
         },
         "almanac": {
             "side": "SERVER"
+        },
+        "voxy": {
+            "update_strategy": "NONE",
+            "subpath": "roxy"
+        },
+        "lod-server-support": {
+            "side": "BOTH"
         }
     },
     "publish": {
