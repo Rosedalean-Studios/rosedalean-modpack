@@ -4,8 +4,10 @@
 - Concurrent Chunk Management Engine (C2ME, server-side)
 - Pack Analytics
 - Resource Dimension (server-side)
+- Roxy (client-side)
 - SculkProtect (server-side)
 - Voice Chat Interaction (server-side)
+- Voxy (client-side)
 
 ### Updated
 - 3D Skin Layers (client-side) from 1.11.4 to 1.12.0
