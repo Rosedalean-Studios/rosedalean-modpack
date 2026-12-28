@@ -20,6 +20,8 @@
 - Added the game rules `endPortalTravel`, `endPortalActivation`, `enderEyeStrongholdSearch` and `endermanPickUpBlocks`, which start with the default values in all worlds
 - Heads of players now also show in command suggestions, configurable in `config/rosedalean_core/chat.json`
 - Text that was not sent now stays in the chat when it closes
+- Fixed the letter of the chat key that sometimes appeared in the chat when it opened, mostly on Linux
+- A message on the title screen tells players if the game has too little or too much RAM, configurable in `config/rosedalean_core/memory.json`
 - Fixed the wrong position of the horse hearts and air bubbles while riding
 - Silk Touch on budding amethyst, player head drops, dyeing placed wool and string from wool are configurable in `config/rosedalean_core/gameplay.json`
 - Placed concrete, concrete powder, terracotta, glazed terracotta, glass, glass panes, shulker boxes, candles, candle cakes and banners can now be dyed by using a dye on them
