@@ -40,6 +40,7 @@
 - Fixed missing recipes from Supplementaries, Supplementaries Squared and Amendments, for example dyed presents and sacks, trapped presents and soap cleaning
 - Fixed missing Supplementaries recipes in EMI on servers
 - Archived logs that were not used for 14 days are now deleted on game start, configurable in `config/rosedalean_core/logs.json`
+- Harmless spam messages no longer appear in the client log, configurable in `config/rosedalean_core/logs.json`
 
 ### Removed
 - EMI Enchanting (client-side)

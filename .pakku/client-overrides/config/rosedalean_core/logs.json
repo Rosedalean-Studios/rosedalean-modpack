@@ -1,0 +1,33 @@
+{
+  "deleteOldLogs": true,
+  "maxAgeDays": 14,
+  "silent": false,
+  "crashAssistantLogs": true,
+  "extraFolders": [],
+  "showSource": false,
+  "hiddenSources": [],
+  "hiddenMessages": [],
+  "hiddenPatterns": [
+    "^Loaded entity [a-z0-9_.-]+:[a-z0-9_./-]+$",
+    "^Shader \\S+ could not find (sampler|uniform) named \\S+ in the specified shader program\\.$",
+    "^Unable to find texture [a-z0-9_.-]+:textures/trims/models/armor/",
+    "^Found existing entry for \\S+ in minecraft:\\w+$",
+    "^(Registering|Running) callback for \\S+ (in|and) \\S+$",
+    "^Registering (S2C|C2S) receiver with id ",
+    "^No data fixer registered for ",
+    "^Unknown sound in sound rate config: ",
+    "^Your custom \\S+ recipe \\(\\S+\\) specified a duration\\. Durations have no impact",
+    "^Model loader '(amendments|supplementaries|sophisticatedbackpacks|sophisticatedstorage|porting_lib):\\w+' not found\\. Registered loaders: ",
+    "^Falling back to vanilla logic\\.$",
+    "^Invalid path in mod resource-pack (hats|jadeaddons): ",
+    "^Reflections took \\d+ ms to scan ",
+    "^Constructing (common|client) components for ",
+    "^Aux slot \\d+ created$",
+    "^\\[EMI\\] Untranslated recipe category ",
+    "^\\[Extra Mod Integrations\\] Skipping integration for ",
+    "AsyncNodeManager\\$\\w+\\]: (Expanding scatter update buffer|Resizing scratch data buffer) to",
+    "^#{10} GL ERROR #{10}$",
+    "^@ (Pre render|Render|Post render)$",
+    "^6554[48]: Wayland: (Failed to encode keysym as UTF-8|The platform does not support setting the cursor position)$"
+  ]
+}
