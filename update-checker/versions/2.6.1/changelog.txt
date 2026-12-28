@@ -1,7 +1,7 @@
 ## Changelog 2.6.1
 
 ### Added
-- Rosedalean Core (client-side)
+- Rosedalean Core
 
 ### Changed
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
