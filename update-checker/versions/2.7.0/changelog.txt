@@ -52,6 +52,7 @@
 - Fixed missing Supplementaries recipes in EMI on servers
 - Archived logs that were not used for 14 days are now deleted on game start, configurable in `config/rosedalean_core/logs.json`
 - Harmless spam messages no longer appear in the client and server logs, configurable in `config/rosedalean_core/logs.json`
+- The game no longer waits for a slow launcher window or disk when it writes the log, configurable in `config/rosedalean_core/logs.json`
 
 ### Removed
 - EMI Enchanting (client-side)
