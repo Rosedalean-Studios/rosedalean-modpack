@@ -21,6 +21,9 @@
 - Heads of players now also show in command suggestions, configurable in `config/rosedalean_core/chat.json`
 - Fixed a memory leak from Sophisticated Storage and Sophisticated Backpacks that slowed down the server after some hours
 - Fixed memory leaks in the client from Flywheel (Create), Show Me Your Skin, JourneyMap, GeckoLib and FTB Library that made RAM usage go up with every relog and dimension change
+- Fixed the shared JourneyMap map, which often downloaded the full server map again after a restart
+- Loading the shared map uses much less of the main thread, and chunks of other dimensions load when you go there
+- Fixed a freeze from Emojiful when the command suggestions had many entries
 - Fixed the letter of the chat key that sometimes appeared in the chat when it opened, mostly on Linux
 - A message on the title screen tells players if the game has too little or too much RAM, configurable in `config/rosedalean_core/memory.json`
 - Fixed the wrong position of the horse hearts and air bubbles while riding
