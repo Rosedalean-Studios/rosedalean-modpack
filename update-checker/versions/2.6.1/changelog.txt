@@ -21,6 +21,8 @@
 - Text that was not sent now stays in the chat when it closes
 - Fixed the wrong position of the horse hearts and air bubbles while riding
 - Silk Touch on budding amethyst, player head drops, dyeing placed wool and string from wool are configurable in `config/rosedalean_core/gameplay.json`
+- Placed concrete, concrete powder, terracotta, glazed terracotta, glass, glass panes, shulker boxes, candles, candle cakes and banners can now be dyed by using a dye on them
+- Players now have more death messages, which data packs can change
 - Clients now use the item rules of the server
 - Creepers no longer destroy blocks when `mobGriefing` is off
 - Fixed missing recipes from Supplementaries, Supplementaries Squared and Amendments, for example dyed presents and sacks, trapped presents and soap cleaning
