@@ -1,0 +1,4 @@
+key_key.walkers:key.keyboard.unknown:NONE
+key_key.walkers_unlock:key.keyboard.unknown:NONE
+key_key.walkers_variants:key.keyboard.unknown:NONE
+key_key.walkers_ability:key.keyboard.unknown:NONE

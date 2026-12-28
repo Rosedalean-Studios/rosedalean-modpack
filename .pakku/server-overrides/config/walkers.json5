@@ -1,0 +1,6 @@
+{
+  // Only listed players can scan mobs and morph with a key. Add players with "/walkers playerBlacklist add <player>".
+  "playerBlacklistIsWhitelist": true,
+  // Players in the warden shape do not get the darkness effect. Players near them still do.
+  "wardenIsBlinded": false
+}

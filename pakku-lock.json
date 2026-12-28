@@ -2658,6 +2658,49 @@
             ]
         },
         {
+            "pakku_id": "AvxJt6vXukhJSPfB",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "crafted-core"
+            },
+            "name": {
+                "modrinth": "CraftedCore"
+            },
+            "id": {
+                "modrinth": "Dg7PHdkJ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "craftedcore-5.8.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/H11ywB5r/craftedcore-5.8.3.jar",
+                    "id": "H11ywB5r",
+                    "parent_id": "Dg7PHdkJ",
+                    "hashes": {
+                        "sha512": "a3347d00a95b87d60821cdb91532cdd8224fc9e8e3d8bf43db7b525b137085e02fcfef8d7a08366de531a5541e456fd84c45c569f3f5a015398f2300cb1f1bca",
+                        "sha1": "e31f94b4d9ba9fce6c4de78dc351d55e845f3b7b"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 780866,
+                    "date_published": "2026-10-30T12:35:39.640403Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "5MQxYfZGXn4PFkUd",
             "type": "MOD",
             "side": "CLIENT",
@@ -11769,6 +11812,51 @@
                     ],
                     "size": 12620254,
                     "date_published": "2026-05-25T07:56:28.268997Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uqQOI2uBC6N0Z82b",
+            "pakku_links": [
+                "AvxJt6vXukhJSPfB",
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "woodwalkers"
+            },
+            "name": {
+                "modrinth": "woodwalkers"
+            },
+            "id": {
+                "modrinth": "Sr1HeD8z"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "walkers-5.8.13.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Sr1HeD8z/versions/rnxXXoos/walkers-5.8.13.jar",
+                    "id": "rnxXXoos",
+                    "parent_id": "Sr1HeD8z",
+                    "hashes": {
+                        "sha512": "80955283ffae67c785c625e2d0a9d81a55fa01a3dd7e7938e0fe2da1baf6dd77259e399b394054518c721a71143c1aebd6e604ae98ada38813cbb5a89ce08172",
+                        "sha1": "030dbeecdea1de9499a1ae592920909ad0776ee9"
+                    },
+                    "required_dependencies": [
+                        "Dg7PHdkJ",
+                        "P7dR8mSH"
+                    ],
+                    "size": 1132383,
+                    "date_published": "2026-08-28T10:47:10.108207Z"
                 }
             ]
         }
