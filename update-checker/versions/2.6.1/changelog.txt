@@ -13,6 +13,10 @@
 - Large zipped resource packs load faster
 - Items can be removed or restricted in `config/rosedalean_core/items.json`
 - Pinging and joining a server by IP address is faster
+- The last 50 commands now stay in the chat after a relog and a game restart
+- The chat keeps 16384 messages, configurable in `config/rosedalean_core/chat.json`
+- Added the game rules `creeperBlockDamage` and `creeperFuseTime`, which start with the default values in all worlds
+- Creepers no longer destroy blocks when `mobGriefing` is off
 - Fixed missing recipes from Supplementaries, Supplementaries Squared and Amendments, for example dyed presents and sacks, trapped presents and soap cleaning
 - Fixed missing Supplementaries recipes in EMI on servers
 - Archived logs that were not used for 14 days are now deleted on game start, configurable in `config/rosedalean_core/logs.json`

@@ -303,49 +303,6 @@
             ]
         },
         {
-            "pakku_id": "6fbDD2KeSCKAjWCf",
-            "pakku_links": [
-                "iEv2kdXf9djUrhol"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "anti-creeper"
-            },
-            "name": {
-                "modrinth": "Anti-Creeper"
-            },
-            "id": {
-                "modrinth": "VNheL3Wc"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "anticreeper-1.0.0.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/VNheL3Wc/versions/gsy6qcDS/anticreeper-1.0.0.jar",
-                    "id": "gsy6qcDS",
-                    "parent_id": "VNheL3Wc",
-                    "hashes": {
-                        "sha512": "69b1ac10647a9723d838b64cc75251c1e73b4a1aa1d88362624839e907081c5816c1b33ed9355c5a27117ebe4c2fdef761ff3b80c24387105e8a424a85802ebf",
-                        "sha1": "7a6c6632c95feb724266ad673321b03c16c8d55e"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 26105,
-                    "date_published": "2023-06-23T05:34:33.213366Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "f4w5ePGrsmjUiuOp",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -8064,52 +8021,6 @@
                     "required_dependencies": [],
                     "size": 310688,
                     "date_published": "2025-07-23T22:54:11.159732Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "IvEIPaL7OA0AIqqC",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "morechathistory"
-            },
-            "name": {
-                "modrinth": "More Chat History"
-            },
-            "id": {
-                "modrinth": "8qkXwOnk"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "morechathistory-1.3.0.jar",
-                    "mc_versions": [
-                        "1.19.1",
-                        "1.19.2",
-                        "1.19.3",
-                        "1.19.4",
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/PLfxrDkh/morechathistory-1.3.0.jar",
-                    "id": "PLfxrDkh",
-                    "parent_id": "8qkXwOnk",
-                    "hashes": {
-                        "sha512": "b8c097418f9b60b3dce19e6f0a5d2f7ca864f7ac543e589061c898fec141df147296c199fec71f52a5d5d078a6f9ff891704f9d81dcab8653d80885adb551726",
-                        "sha1": "346cce5cb5d89e676d8ed0dca05522369063b3c3"
-                    },
-                    "required_dependencies": [],
-                    "size": 3546,
-                    "date_published": "2024-01-28T16:23:35.663850Z"
                 }
             ]
         },
