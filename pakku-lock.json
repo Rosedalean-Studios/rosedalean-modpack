@@ -6296,43 +6296,6 @@
             ]
         },
         {
-            "pakku_id": "aLIn3VVcBlDH11Zp",
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "journeymap-shared-maps"
-            },
-            "name": {
-                "modrinth": "JourneyMap Shared Maps"
-            },
-            "id": {
-                "modrinth": "xHyp5AYg"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "jmsharedmaps-1.8-1.20.1-fabric.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/xHyp5AYg/versions/IUOVVlNO/jmsharedmaps-1.8-1.20.1-fabric.jar",
-                    "id": "IUOVVlNO",
-                    "parent_id": "xHyp5AYg",
-                    "hashes": {
-                        "sha512": "271fc7c8d88dfc6e21a0adf0c55a9675ff3e691800e688c1330d2d955e8fa7adb6600aa284459cefb8b23a54078115543fd0872e7bb5be52bfc044aabdacc0f8",
-                        "sha1": "1f368d304dad09c1b7bdefeab01fc55d96162c24"
-                    },
-                    "required_dependencies": [],
-                    "size": 166824,
-                    "date_published": "2026-10-25T04:49:12.384239Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "ascllmNFepHN5AV0",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
