@@ -60,9 +60,6 @@
         "tectonic": {
             "side": "BOTH"
         },
-        "transferable-pets": {
-            "side": "BOTH"
-        },
         "trims-color-splash": {
             "side": "BOTH"
         },
@@ -112,9 +109,6 @@
             "side": "SERVER"
         },
         "resourceful-config": {
-            "side": "SERVER"
-        },
-        "almanac": {
             "side": "SERVER"
         },
         "voxy": {

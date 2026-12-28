@@ -88,49 +88,6 @@
             ]
         },
         {
-            "pakku_id": "e6NDPoUf5F5qdqfc",
-            "pakku_links": [
-                "iEv2kdXf9djUrhol"
-            ],
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "almanac"
-            },
-            "name": {
-                "modrinth": "Almanac"
-            },
-            "id": {
-                "modrinth": "Gi02250Z"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "almanac-fabric-1.20.1-1.26.11.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/jrx4zGVm/almanac-fabric-1.20.1-1.26.11.1.jar",
-                    "id": "jrx4zGVm",
-                    "parent_id": "Gi02250Z",
-                    "hashes": {
-                        "sha512": "5f65376d0dbee1c293c152aa77cac9edc7132b1b435d004d02001da13c2accfe6f07d3d83f04c1b843ab95b88984d6825310658185cfd65f826668a4955e4871",
-                        "sha1": "bec2ff989d20f48fb343f7096e038fd21183e22c"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 413626,
-                    "date_published": "2026-11-03T08:38:32.273215Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "XfW5zaNr2zXCDJTr",
             "type": "MOD",
             "side": "SERVER",
@@ -1487,49 +1444,6 @@
                     ],
                     "size": 4829808,
                     "date_published": "2024-07-22T22:36:11.195177Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "v1ObqoQ2EzEmNxbn",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "boat-item-view"
-            },
-            "name": {
-                "modrinth": "Boat Item View"
-            },
-            "id": {
-                "modrinth": "BdKIyOLe"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Boat-Item-View-Fabric-1.20.1-0.0.5.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/BdKIyOLe/versions/Q3Z6GESL/Boat-Item-View-Fabric-1.20.1-0.0.5.jar",
-                    "id": "Q3Z6GESL",
-                    "parent_id": "BdKIyOLe",
-                    "hashes": {
-                        "sha512": "f38bddc133cdc681932c6c8adfa31c71a57f2174a703880c70649f8db5fc01573fdd247c865801ebd6daf7f49ec5b63bc86334a83533526efae5f61113fe7f15",
-                        "sha1": "c71b4fa8fd4ca580f39f94f278c1864c3befca51"
-                    },
-                    "required_dependencies": [],
-                    "size": 1031662,
-                    "date_published": "2023-06-16T10:13:25.844418Z"
                 }
             ]
         },
@@ -4150,54 +4064,6 @@
             ]
         },
         {
-            "pakku_id": "TBJ80FiWbuoGXNAo",
-            "pakku_links": [
-                "k5AmNBb5BvchMJyI"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "emi-enchanting"
-            },
-            "name": {
-                "modrinth": "EMI Enchanting"
-            },
-            "id": {
-                "modrinth": "wbWoo11W"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "emi_enchanting-0.1.2+1.20.1.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/wbWoo11W/versions/lb6uuVk3/emi_enchanting-0.1.2+1.20.1.jar",
-                    "id": "lb6uuVk3",
-                    "parent_id": "wbWoo11W",
-                    "hashes": {
-                        "sha512": "fd46d0dc1ba8d474da39c6eba77137963f106cafbe81d0b0573ac0de0efc9e012ffe533b1c62296194ce297479ccf3277aa00046e948dba4c296d295c8c606f9",
-                        "sha1": "dbc3c4acecdce9b083cde7b91cc95e5ba57b3892"
-                    },
-                    "required_dependencies": [
-                        "fRiHVvU7"
-                    ],
-                    "size": 15241,
-                    "date_published": "2024-09-18T02:20:41.641378Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "QEzhtzKcNDskHps6",
             "pakku_links": [
                 "k5AmNBb5BvchMJyI"
@@ -6727,51 +6593,6 @@
             ]
         },
         {
-            "pakku_id": "NLSMXz4aaxEuqgYS",
-            "pakku_links": [
-                "iEv2kdXf9djUrhol",
-                "e6NDPoUf5F5qdqfc"
-            ],
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "lmd"
-            },
-            "name": {
-                "modrinth": "Let Me Despawn"
-            },
-            "id": {
-                "modrinth": "vE2FN5qn"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "letmedespawn-fabric-1.20.1-1.26.11.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/hJ3xr3m1/letmedespawn-fabric-1.20.1-1.26.11.1.jar",
-                    "id": "hJ3xr3m1",
-                    "parent_id": "vE2FN5qn",
-                    "hashes": {
-                        "sha512": "cc7bcf05bc5fc3a8967327ac9c62fb7ad74de2a935c6eb3c8f220d96ef9cc8e94a0b5c2cc3dc7616cc5e6a92b536cd9317736d7813f4a01fe0df9c1bf6666e90",
-                        "sha1": "7a58605a4d3400496cb841f7eb46150109b02aba"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH",
-                        "Gi02250Z"
-                    ],
-                    "size": 27175,
-                    "date_published": "2026-11-03T08:38:37.998904Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "kwosKky2ysElcb6g",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -8791,47 +8612,6 @@
             ]
         },
         {
-            "pakku_id": "TXoO6kMw2qTiNjYp",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "record-vault"
-            },
-            "name": {
-                "modrinth": "Ronco Record Vault"
-            },
-            "id": {
-                "modrinth": "4ov3X85M"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "record-vault-0.1.1-1-dc4631dd-1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4ov3X85M/versions/OvbPErI0/record-vault-0.1.1-1-dc4631dd-1.20.1.jar",
-                    "id": "OvbPErI0",
-                    "parent_id": "4ov3X85M",
-                    "hashes": {
-                        "sha512": "7f44a60601014e16d19e69562a8ceb43ee8289a9bd1ddff3aef2bdaaca430926ad1db495b1a66d0342f6f8a51bf8285d17f8ebd3c832946a95248c3da7936793",
-                        "sha1": "18e2f70ae87b31b6b7e646c8740e90b4e5ac404e"
-                    },
-                    "required_dependencies": [],
-                    "size": 22208,
-                    "date_published": "2024-04-23T18:15:49.489229Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "819lnL0Ih3aXogRf",
             "type": "MOD",
             "side": "CLIENT",
@@ -10240,45 +10020,6 @@
                     ],
                     "size": 378169,
                     "date_published": "2026-12-26T10:29:22.512235Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "85p4ptPdcufszQlg",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "transferable-pets"
-            },
-            "name": {
-                "modrinth": "Transferable Pets"
-            },
-            "id": {
-                "modrinth": "C3DwnxOJ"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "transferable_pets-[1.20-1.20.2]-1.0.4.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/C3DwnxOJ/versions/JqI8JnXE/transferable_pets-[1.20-1.20.2]-1.0.4.jar",
-                    "id": "JqI8JnXE",
-                    "parent_id": "C3DwnxOJ",
-                    "hashes": {
-                        "sha512": "5dbb53be59ccf9a357d984d64132e725a0df5bd0de2501ce0bf4755f0709faf0da90c68f23e115d11aceb19bf551812bdda40f7adb58e22b9d1e2a577c54181a",
-                        "sha1": "3d12db33eda8d555568b105e6ca04abd901fc2a1"
-                    },
-                    "required_dependencies": [],
-                    "size": 123737,
-                    "date_published": "2023-11-11T00:42:00.286240Z"
                 }
             ]
         },
