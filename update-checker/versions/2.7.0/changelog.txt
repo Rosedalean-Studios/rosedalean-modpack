@@ -56,5 +56,24 @@
 - The game no longer waits for a slow launcher window or disk when it writes the log, configurable in `config/rosedalean_core/logs.json`
 
 ### Removed
+- Almanac (server-side)
+- Anti-Creeper
+- Better Mount HUD (client-side)
+- Boat Item View (client-side)
+- Chat Heads (client-side)
+- Collective
+- Disable End Portals (server-side)
+- Disable Enderman Picking Up Blocks
 - EMI Enchanting (client-side)
-- Several small mods
+- Fast IP Ping (client-side)
+- Item Obliterator
+- Let Me Despawn (server-side)
+- More Chat History (client-side)
+- Necronomicon API
+- Players Drop Heads
+- ResourcePackCached (client-side)
+- Ronco Record Vault
+- Silk Touch Budding Amethyst [PurpurPack] (server-side)
+- Thulium
+- Transferable Pets
+- Wool Tweaks (server-side)
