@@ -14,12 +14,12 @@
 - Large zipped resource packs load faster
 - Items can be removed or restricted in `config/rosedalean_core/items.json`
 - Pinging and joining a server by IP address is faster
-- The last 50 commands now stay in the chat after a relog and a game restart
+- The last 100 messages and commands you sent now come back with the up arrow in the chat, also after a relog and a game restart
 - The chat keeps 16384 messages, configurable in `config/rosedalean_core/chat.json`
 - Added the game rules `creeperBlockDamage` and `creeperFuseTime`, which start with the default values in all worlds
 - Added the game rules `endPortalTravel`, `endPortalActivation`, `enderEyeStrongholdSearch` and `endermanPickUpBlocks`, which start with the default values in all worlds
 - Heads of players now also show in command suggestions, configurable in `config/rosedalean_core/chat.json`
-- Text that was not sent now stays in the chat when it closes
+- Fixed a memory leak from Sophisticated Storage and Sophisticated Backpacks that slowed down the server after some hours
 - Fixed the letter of the chat key that sometimes appeared in the chat when it opened, mostly on Linux
 - A message on the title screen tells players if the game has too little or too much RAM, configurable in `config/rosedalean_core/memory.json`
 - Fixed the wrong position of the horse hearts and air bubbles while riding
