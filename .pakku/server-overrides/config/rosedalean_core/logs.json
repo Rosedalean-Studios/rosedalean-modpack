@@ -1,0 +1,28 @@
+{
+  "deleteOldLogs": true,
+  "maxAgeDays": 14,
+  "silent": false,
+  "crashAssistantLogs": true,
+  "extraFolders": [],
+  "showSource": false,
+  "hiddenSources": [],
+  "hiddenMessages": [],
+  "hiddenPatterns": [
+    "^Map streaming since last report: ",
+    "^Map preparation complete: ",
+    "^Saving all player data\\.\\.$",
+    "^All player data saved\\.$",
+    "^Saved \\d+ timestamp cache entries to ",
+    "^Failed to handle entity type entity\\.supplementaries\\.",
+    "^\\[STDOUT\\]: (sync|sending) to class_3222\\[",
+    "^Force-loading class ",
+    "^Found existing entry for \\S+ in minecraft:\\w+$",
+    "^(Registering|Running) callback for \\S+ (in|and) \\S+$",
+    "^Registering (S2C|C2S) receiver with id ",
+    "^Failed to parse recipe 'create_vibrant_vaults:.*Ingredient 'ingredient' can't be empty",
+    "^Parsing error loading custom advancement copycats:recipes/.*Missing criteria",
+    "^Your custom \\S+ recipe \\(\\S+\\) specified a duration\\. Durations have no impact",
+    "^Reflections took \\d+ ms to scan ",
+    "^Constructing common components for "
+  ]
+}
