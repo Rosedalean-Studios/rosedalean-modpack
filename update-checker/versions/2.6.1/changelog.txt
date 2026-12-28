@@ -6,6 +6,7 @@
 ### Changed
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
 - Added `config/lss-server-config.json` server configuration override disabling LSS chunk generation and lowering LOD distance, disk reader threads, bandwidth, and queue limits
+- Blacklisted villagers (`minecraft:villager`) and all signs (`#minecraft:all_signs`, `*:*_sign`) in `config/carryon-common.json`
 - The server resource pack stays loaded after a disconnect and a game restart
 - The game no longer loads resources twice on start
 - Closing the resource pack screen without changes no longer reloads resources
