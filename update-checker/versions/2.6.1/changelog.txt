@@ -1,5 +1,15 @@
 ## Changelog 2.6.1
 
+### Added
+- Rosedalean Core (client-side)
+
 ### Changed
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
 - Added `config/lss-server-config.json` server configuration override disabling LSS chunk generation and lowering LOD distance, disk reader threads, bandwidth, and queue limits
+- The server resource pack stays loaded after a disconnect and a game restart
+- The game no longer loads resources twice on start
+- Closing the resource pack screen without changes no longer reloads resources
+- Archived logs that were not used for 14 days are now deleted on game start, configurable in `config/rosedalean_core/logs.json`
+
+### Removed
+- Several small mods
