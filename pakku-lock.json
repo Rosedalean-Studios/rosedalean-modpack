@@ -1178,47 +1178,6 @@
             ]
         },
         {
-            "pakku_id": "evoe7p6tlSTiJbsg",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "better-mount-hud"
-            },
-            "name": {
-                "modrinth": "Better Mount HUD"
-            },
-            "id": {
-                "modrinth": "kqJFAPU9"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "bettermounthud-1.2.2.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/h1QpxElt/bettermounthud-1.2.2.jar",
-                    "id": "h1QpxElt",
-                    "parent_id": "kqJFAPU9",
-                    "hashes": {
-                        "sha512": "1275717f84ece63f59714162a68b4e19ca626f843acefbfca49f4d446665559edd007db20cf4e66abf9ff1e76fe05f36bf5ca88fb1e63ef78c15a6b7fef01bb6",
-                        "sha1": "6942fb39ca2e87208b0b0630a5efc4511c82dcf4"
-                    },
-                    "required_dependencies": [],
-                    "size": 21587,
-                    "date_published": "2023-06-08T18:15:08.943049Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "pUc2flawH3EpauJm",
             "pakku_links": [
                 "ZwJIm4s0vDz4o68r",
@@ -1857,44 +1816,6 @@
             ]
         },
         {
-            "pakku_id": "2EpPSYHXkURfHeKQ",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "chat-heads"
-            },
-            "name": {
-                "modrinth": "Chat Heads"
-            },
-            "id": {
-                "modrinth": "Wb5oqrBJ"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "chat_heads-0.15.7-fabric-1.20.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar",
-                    "id": "nZ2Esof8",
-                    "parent_id": "Wb5oqrBJ",
-                    "hashes": {
-                        "sha512": "adf4ac2dcfbfdda797ed04bef403587c13f7633919669bfa22adad6f3b2524f23000e09dc1cdf98bbd2066e1a795f20e14641ee35483632aa4c8896d988cac15",
-                        "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce"
-                    },
-                    "required_dependencies": [],
-                    "size": 86846,
-                    "date_published": "2026-08-13T20:21:45.103054Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "kprafVcdIKNnq61j",
             "pakku_links": [
                 "lFb2NjoimdQwuGoJ",
@@ -2350,46 +2271,6 @@
                     "required_dependencies": [],
                     "size": 5363792,
                     "date_published": "2023-09-17T23:03:53.252124Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "26NJNhACPuC6pSOl",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "collective"
-            },
-            "name": {
-                "modrinth": "Collective"
-            },
-            "id": {
-                "modrinth": "e0M1UDsY"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "collective-1.20.1-9.8.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "neoforge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/RGH35kCM/collective-1.20.1-9.8.jar",
-                    "id": "RGH35kCM",
-                    "parent_id": "e0M1UDsY",
-                    "hashes": {
-                        "sha512": "ac0f7e4907fd62cfed9d3fd0ac49acbe4e0ece713d830d65319c61e5f7b69c2b8fedf78b978b55bf02465e1f5c9e2e1e2250bfa920825ad2b7970d3b4e80cef4",
-                        "sha1": "ccefd80941af6795af993011731fe4f2cb598475"
-                    },
-                    "required_dependencies": [],
-                    "size": 1244983,
-                    "date_published": "2026-12-23T16:43:21.541270Z"
                 }
             ]
         },
@@ -4064,124 +3945,6 @@
                     ],
                     "size": 167185,
                     "date_published": "2024-11-18T23:22:32.228084Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "bi2ZQrcNoEM7hfbo",
-            "pakku_links": [
-                "iEv2kdXf9djUrhol"
-            ],
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "disable-end-portals"
-            },
-            "name": {
-                "modrinth": "Disable End Portals"
-            },
-            "id": {
-                "modrinth": "ILMYHSRT"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "disable-end-portals-1.0.2+1.19.4-1.21.4.jar",
-                    "mc_versions": [
-                        "1.19.4",
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6",
-                        "1.21",
-                        "1.21.1",
-                        "1.21.2",
-                        "1.21.3",
-                        "1.21.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ILMYHSRT/versions/y8fIRGmj/disable-end-portals-1.0.2+1.19.4-1.21.4.jar",
-                    "id": "y8fIRGmj",
-                    "parent_id": "ILMYHSRT",
-                    "hashes": {
-                        "sha512": "88ed23ab88fe0b88b9c61e022997ae915c248db87d8475bbea8dd109a178b0493e15cf0eeba73e72a7cd09abe636e176d91159245057043658c8414cda93b2d2",
-                        "sha1": "819318813abc1052d2542c422ceb43b117326b63"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 12001,
-                    "date_published": "2026-10-18T06:56:10.292028Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "aRbeVkw0g3UvcCq0",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "disable-enderman-picking-up-blocks"
-            },
-            "name": {
-                "modrinth": "Disable Enderman Picking Up Blocks"
-            },
-            "id": {
-                "modrinth": "Ec6K5FYS"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "depub.jar",
-                    "mc_versions": [
-                        "1.18.2",
-                        "1.19",
-                        "1.19.1",
-                        "1.19.2",
-                        "1.19.3",
-                        "1.19.4",
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6",
-                        "1.21",
-                        "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
-                        "1.21.2",
-                        "1.21.3",
-                        "1.21.4",
-                        "1.21.5",
-                        "1.21.6",
-                        "1.21.7",
-                        "1.21.8",
-                        "1.21.9"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "neoforge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Ec6K5FYS/versions/FaAhSsAD/depub.jar",
-                    "id": "FaAhSsAD",
-                    "parent_id": "Ec6K5FYS",
-                    "hashes": {
-                        "sha512": "367978e63d04b2b3df535afd33c93be97c62c49b2954a721b6ad63ae3f9baa38f62d1137fde5ea80fde5c88391e1993c31f7d2428f1da44ac0a597a77da32304",
-                        "sha1": "9c6dc9ab5004ddb24d38508f7e0b434897bf790a"
-                    },
-                    "required_dependencies": [],
-                    "size": 27684,
-                    "date_published": "2025-07-26T08:09:28.410394Z"
                 }
             ]
         },
@@ -8645,51 +8408,6 @@
             ]
         },
         {
-            "pakku_id": "X0vuOrtSVauz8Wlm",
-            "pakku_links": [
-                "iEv2kdXf9djUrhol"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "players-drop-heads"
-            },
-            "name": {
-                "modrinth": "Players Drop Heads"
-            },
-            "id": {
-                "modrinth": "NU7qMnLN"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "players-drop-heads-15.1.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NU7qMnLN/versions/wJ79Q5g9/players-drop-heads-15.1.jar",
-                    "id": "wJ79Q5g9",
-                    "parent_id": "NU7qMnLN",
-                    "hashes": {
-                        "sha512": "f729e7a6eb1614c780e5cb1fed7a57531813eee49473c7a8876606daff49d59104aa6be04f64a1e72902279d2922e0b22fc0a922f2418471b91c4c787f4b2ff7",
-                        "sha1": "4e1ff124a284a4f0bd7fcc95eb1f70d050762c7d"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 39028,
-                    "date_published": "2023-06-07T16:26:31.484382Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "RvU6cn8id1VSL6qg",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"
@@ -9395,48 +9113,6 @@
                     "required_dependencies": [],
                     "size": 37122,
                     "date_published": "2023-09-17T08:10:41.279431Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "P3J6DMnRTHqtMnuh",
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "purpurpacks-silk-touch-budding-amethyst"
-            },
-            "name": {
-                "modrinth": "Silk Touch Budding Amethyst [PurpurPack]"
-            },
-            "id": {
-                "modrinth": "7P6tQJuB"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "purpurpacks-silk-touch-budding-amethyst-1.3.jar",
-                    "mc_versions": [
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/7P6tQJuB/versions/p31OQTic/purpurpacks-silk-touch-budding-amethyst-1.3.jar",
-                    "id": "p31OQTic",
-                    "parent_id": "7P6tQJuB",
-                    "hashes": {
-                        "sha512": "6129370106c90f8b970203fb44054756c4642b3b049fd8b29d42505eed73a83f5bf6121805710475a36ea974eaf161a2863e88f08bb1c200c9695831ed907b2e",
-                        "sha1": "d9aacc94eed3712c7da1929ea45ad493afc13054"
-                    },
-                    "required_dependencies": [],
-                    "size": 32094,
-                    "date_published": "2023-11-28T01:14:28.186667Z"
                 }
             ]
         },
@@ -11138,51 +10814,6 @@
                     "required_dependencies": [],
                     "size": 9005634,
                     "date_published": "2023-10-15T05:38:11.512686Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "5h6jyUfXSIoZNMRS",
-            "pakku_links": [
-                "26NJNhACPuC6pSOl"
-            ],
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "wool-tweaks"
-            },
-            "name": {
-                "modrinth": "Wool Tweaks"
-            },
-            "id": {
-                "modrinth": "lqQsKUma"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "wooltweaks-1.20.1-4.2.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "neoforge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lqQsKUma/versions/7xV8FsGP/wooltweaks-1.20.1-4.2.jar",
-                    "id": "7xV8FsGP",
-                    "parent_id": "lqQsKUma",
-                    "hashes": {
-                        "sha512": "cf9d6487714e5bb90a554ac104b197a305465f73d17265cf43064fa6ee2272673e068c997d02ceca72ab773922acf7a85fcf119a03277923187f0241b6798916",
-                        "sha1": "d2e0b9246cd0d8ca786e24a1cdcdf6986cddb5c9"
-                    },
-                    "required_dependencies": [
-                        "e0M1UDsY"
-                    ],
-                    "size": 40268,
-                    "date_published": "2026-12-21T12:50:27.979191Z"
                 }
             ]
         },

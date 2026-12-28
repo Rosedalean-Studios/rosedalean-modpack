@@ -16,6 +16,12 @@
 - The last 50 commands now stay in the chat after a relog and a game restart
 - The chat keeps 16384 messages, configurable in `config/rosedalean_core/chat.json`
 - Added the game rules `creeperBlockDamage` and `creeperFuseTime`, which start with the default values in all worlds
+- Added the game rules `endPortalTravel`, `endPortalActivation`, `enderEyeStrongholdSearch` and `endermanPickUpBlocks`, which start with the default values in all worlds
+- Heads of players now also show in command suggestions, configurable in `config/rosedalean_core/chat.json`
+- Text that was not sent now stays in the chat when it closes
+- Fixed the wrong position of the horse hearts and air bubbles while riding
+- Silk Touch on budding amethyst, player head drops, dyeing placed wool and string from wool are configurable in `config/rosedalean_core/gameplay.json`
+- Clients now use the item rules of the server
 - Creepers no longer destroy blocks when `mobGriefing` is off
 - Fixed missing recipes from Supplementaries, Supplementaries Squared and Amendments, for example dyed presents and sacks, trapped presents and soap cleaning
 - Fixed missing Supplementaries recipes in EMI on servers
