@@ -20,6 +20,8 @@
 - Added the game rules `endPortalTravel`, `endPortalActivation`, `enderEyeStrongholdSearch` and `endermanPickUpBlocks`, which start with the default values in all worlds
 - Heads of players now also show in command suggestions, configurable in `config/rosedalean_core/chat.json`
 - Fixed a memory leak from Sophisticated Storage and Sophisticated Backpacks that slowed down the server after some hours
+- Fixed a server freeze of about 2 seconds every 10 minutes, caused by hats of despawned mobs that old versions of Hats Renewed kept in the save file
+- WorldEdit uses about 2 GB less RAM on the server
 - Fixed memory leaks in the client from Flywheel (Create), Show Me Your Skin, JourneyMap, GeckoLib and FTB Library that made RAM usage go up with every relog and dimension change
 - Fixed the shared JourneyMap map, which often downloaded the full server map again after a restart
 - Loading the shared map uses much less of the main thread, and chunks of other dimensions load when you go there
