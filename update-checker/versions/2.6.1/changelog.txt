@@ -9,6 +9,10 @@
 - The server resource pack stays loaded after a disconnect and a game restart
 - The game no longer loads resources twice on start
 - Closing the resource pack screen without changes no longer reloads resources
+- The loading screen and the title screen no longer fade in and out
+- Large zipped resource packs load faster
+- Items can be removed or restricted in `config/rosedalean_core/items.json`
+- Pinging and joining a server by IP address is faster
 - Archived logs that were not used for 14 days are now deleted on game start, configurable in `config/rosedalean_core/logs.json`
 
 ### Removed

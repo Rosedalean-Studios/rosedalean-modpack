@@ -5412,47 +5412,6 @@
             ]
         },
         {
-            "pakku_id": "isROLDqQUvtniXek",
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "fast-ip-ping"
-            },
-            "name": {
-                "modrinth": "Fast IP Ping"
-            },
-            "id": {
-                "modrinth": "9mtu0sUO"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "fast-ip-ping-v1.0.8-mc1.20.4-fabric.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/orESoHrJ/fast-ip-ping-v1.0.8-mc1.20.4-fabric.jar",
-                    "id": "orESoHrJ",
-                    "parent_id": "9mtu0sUO",
-                    "hashes": {
-                        "sha512": "679fad0008e7f62d93f017215d93213dde373b3f758f25172c745d4401dcdcbf22265eb68dec32027f01a5e68582646907c689690d9435d68910b187513a7801",
-                        "sha1": "847a3adacb1d69703098ca4f35c9bd67c096a2fa"
-                    },
-                    "required_dependencies": [],
-                    "size": 10378,
-                    "date_published": "2025-12-10T19:52:15.908449Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "T6JWEMWcoMQcRWEO",
             "pakku_links": [
                 "ZwJIm4s0vDz4o68r",
@@ -6501,46 +6460,6 @@
                     ],
                     "size": 2726899,
                     "date_published": "2025-03-03T00:22:55.778804Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "bgRnwdSPy08iHn8r",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "item-obliterator"
-            },
-            "name": {
-                "modrinth": "Item Obliterator"
-            },
-            "id": {
-                "modrinth": "3ESR84kR"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Item_Obliterator-MC1.20.1-Fabric_Quilt-2.3.0.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3ESR84kR/versions/tl9Z9uga/Item_Obliterator-MC1.20.1-Fabric_Quilt-2.3.0.jar",
-                    "id": "tl9Z9uga",
-                    "parent_id": "3ESR84kR",
-                    "hashes": {
-                        "sha512": "5a10a7644dbcc622720c7273473b7b51c31658b89d8850eed8225849f140b20981e3ecd456837e7c0fe41559b4e23e5440eb3f0a9bcc0a0c6e5b3481e71918f6",
-                        "sha1": "f03f73b69303aaf4306b6b35be223d780fc15f8d"
-                    },
-                    "required_dependencies": [],
-                    "size": 28620,
-                    "date_published": "2024-06-13T17:55:18.856871Z"
                 }
             ]
         },
@@ -8362,47 +8281,6 @@
                     ],
                     "size": 11280107,
                     "date_published": "2026-10-22T15:56:19.347717Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "YEzpV8lMmW7CQbmI",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "necronomicon"
-            },
-            "name": {
-                "modrinth": "Necronomicon API"
-            },
-            "id": {
-                "modrinth": "P1Kv5EAO"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Necronomicon-Fabric-1.6.0+1.20.1.jar",
-                    "mc_versions": [
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/bgc6xYvl/Necronomicon-Fabric-1.6.0+1.20.1.jar",
-                    "id": "bgc6xYvl",
-                    "parent_id": "P1Kv5EAO",
-                    "hashes": {
-                        "sha512": "c412d5e028085b6b21c611b3d2c60bbc9f4aae442bb448e80a40a44568d715415d5713f1bdc7e023937e7f7d50e855b47dd31e4fed4cfb856f709c0c0996e782",
-                        "sha1": "86e4ba3727be9ef8816844aa15f45db099ecb858"
-                    },
-                    "required_dependencies": [],
-                    "size": 37533,
-                    "date_published": "2024-10-01T04:12:31.988179Z"
                 }
             ]
         },
@@ -10733,42 +10611,6 @@
                     ],
                     "size": 322417,
                     "date_published": "2026-10-04T05:25:29.320325Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "ZZHe1pnSUIpLAu6c",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "thulium"
-            },
-            "name": {
-                "curseforge": "Thulium"
-            },
-            "id": {
-                "curseforge": "1462886"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "thuliumfabric-1.0.0.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7700/46/thuliumfabric-1.0.0.jar",
-                    "id": "7700046",
-                    "parent_id": "1462886",
-                    "hashes": {
-                        "sha1": "248b19b8f86bbab05953537b12672dc9afc2014b",
-                        "md5": "a23b8ca86d50ca8b82c6c1e60b6a76f9"
-                    },
-                    "required_dependencies": [],
-                    "size": 21159,
-                    "date_published": "2026-03-02T08:30:11.923Z"
                 }
             ]
         },
