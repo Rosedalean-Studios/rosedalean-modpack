@@ -2720,7 +2720,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "CraterLib-Fabric-1.20-3.1.3.jar",
+                    "file_name": "CraterLib-Fabric-1.20-3.1.4.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1"
@@ -2730,18 +2730,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/hNb7qBWi/CraterLib-Fabric-1.20-3.1.3.jar",
-                    "id": "hNb7qBWi",
+                    "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/V5Hhlrox/CraterLib-Fabric-1.20-3.1.4.jar",
+                    "id": "V5Hhlrox",
                     "parent_id": "Nn8Wasaq",
                     "hashes": {
-                        "sha512": "714c8c37bd3617a98d99b76fcc03fe4f073da2e2d20c73063072be2ccd2848fb829c1ff6be39d4a2288c5da79a30b877fb2b5cc99ed7e00dc937bc11bf27bbff",
-                        "sha1": "7bbd8e90453ea130dc2819a20e86cba9637024fc"
+                        "sha512": "9955a3bd48264bf55a2ebf765d7f8e8cb3ece459a5d9f5e81c365f7937b9d289135d334b88565289fa5ba1f58df1bd3d43ea9f6db15dd9a5a5750d6a955670c5",
+                        "sha1": "71ef712cfe4e7421626055579966101407c3a5fe"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1487985,
-                    "date_published": "2026-09-15T07:13:07.252491Z"
+                    "size": 1488165,
+                    "date_published": "2026-12-27T11:52:36.269786Z"
                 }
             ]
         },
@@ -3878,7 +3878,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "dragonlib-3.1.1+mc1.20.1-fabric.jar",
+                    "file_name": "dragonlib-3.1.2+mc1.20.1-fabric.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3886,16 +3886,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/8EGRzbmF/dragonlib-3.1.1+mc1.20.1-fabric.jar",
-                    "id": "8EGRzbmF",
+                    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/gS9WWJAn/dragonlib-3.1.2+mc1.20.1-fabric.jar",
+                    "id": "gS9WWJAn",
                     "parent_id": "sbIsGaOV",
                     "hashes": {
-                        "sha512": "9a315760010e98b63ea9778da4cd330bb28e61a4dd81b83189f6846f8ba098ca6d8bf83043525ade756318f9d33dca2f31185f489837ab61fbf0cbf753e2a9ae",
-                        "sha1": "548f52e107d24b48c9add587fe2a8071b8a166ea"
+                        "sha512": "d4d504fbfd97c8d59d2378942b9beddf30338fe5ae6cea826d49b85304c7337878594e2ae34806dad25cd7c7f304499e3ba675cf0ed9c43e9f9611906a59d98e",
+                        "sha1": "dc0be3b95ce86bdbe073698dd9c3b087544a0681"
                     },
                     "required_dependencies": [],
-                    "size": 3674576,
-                    "date_published": "2026-12-24T09:32:17.488697Z"
+                    "size": 3674590,
+                    "date_published": "2026-12-27T16:52:06.818263Z"
                 }
             ]
         },
@@ -5734,7 +5734,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "icys-better-horses-2.1.8-fab-1.20.1.jar",
+                    "file_name": "icys-better-horses-2.5.0-modrinth-fab-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -5742,18 +5742,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/WawWpmlE/icys-better-horses-2.1.8-fab-1.20.1.jar",
-                    "id": "WawWpmlE",
+                    "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/JqnmXDLg/icys-better-horses-2.5.0-modrinth-fab-1.20.1.jar",
+                    "id": "JqnmXDLg",
                     "parent_id": "XlUm5I57",
                     "hashes": {
-                        "sha512": "3186f764fd5d66b9e34b74cd43e84d70f7c037ca95c543a8aa7e5feef87cb5376071a388a1ad172a8bd12e482ea92e771150597b2c146df1a9557bd09b6b6d75",
-                        "sha1": "e72837578e7d1592e94c914377aeef362fd89180"
+                        "sha512": "c9fa3de687ef30e982e3769d14b6e71650a035278a487b0ccf8bd0d8b6e9581ea5b571b403bc9d53ec1997188e4982be90ce90188411751365f86c6cb80a9102",
+                        "sha1": "878cbcff5a514eb669142eb33aea26e1ad68458d"
                     },
-                    "required_dependencies": [
-                        "8BmcQJ2H"
-                    ],
-                    "size": 3859508,
-                    "date_published": "2026-10-29T12:18:41.873654Z"
+                    "required_dependencies": [],
+                    "size": 8032701,
+                    "date_published": "2026-12-27T16:19:21.538894Z"
                 }
             ]
         },
@@ -5773,7 +5771,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
+                    "file_name": "ImmediatelyFast-Fabric-1.5.7+1.20.4.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1",
@@ -5786,16 +5784,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/Idc4tXPI/ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
-                    "id": "Idc4tXPI",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/m9DLVqQ4/ImmediatelyFast-Fabric-1.5.7+1.20.4.jar",
+                    "id": "m9DLVqQ4",
                     "parent_id": "5ZwdcRci",
                     "hashes": {
-                        "sha512": "a8b7c254569a144474cae63b44a174905a13f3d5774c078d39ee58e15ba89abf011f26637a17dd7345c2200417809ba39d20f1e08bb995d7a568d3a7ac3294a8",
-                        "sha1": "5828fb11141fb1a0c1372b49a95c80945f4345de"
+                        "sha512": "0fcc74a30a650255696172f3d45aa2be1370febb20aa629a67345bb53c2da191aead4a50f493091ff01e816c080f926749de962e612634ba03b717711705128d",
+                        "sha1": "5a3abaf2362d0daa27c64d5254282c62a71c5b80"
                     },
                     "required_dependencies": [],
-                    "size": 348868,
-                    "date_published": "2026-12-14T18:34:26.445158Z"
+                    "size": 347773,
+                    "date_published": "2026-12-27T23:52:00.746724Z"
                 }
             ]
         },
@@ -8642,7 +8640,10 @@
                         "sha512": "40ee31714e5a4dc4a08492d1bced908d2f68ad72d91f7d355804946d935b603f1940c6a5983e5656932ef2d2eafb0b6ea9f25e6ec25b4654cbd37f3918aa9503",
                         "sha1": "c53b30a98598a2d817f469f6aca630f9c09c8522"
                     },
-                    "required_dependencies": [],
+                    "required_dependencies": [
+                        "AANobbMI",
+                        "P7dR8mSH"
+                    ],
                     "size": 6011606,
                     "date_published": "2026-12-27T00:15:25.459029Z"
                 }
@@ -8915,7 +8916,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SimpleDiscordLink-Universal-3.4.5.jar",
+                    "file_name": "SimpleDiscordLink-Universal-3.4.6.jar",
                     "mc_versions": [
                         "1.18.2",
                         "1.19.2",
@@ -8923,8 +8924,6 @@
                         "1.20.1",
                         "1.21",
                         "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
                         "1.21.3",
                         "1.21.4",
                         "1.21.5",
@@ -8932,9 +8931,13 @@
                         "1.21.7",
                         "1.21.8",
                         "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -8943,18 +8946,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Sh0YauEf/versions/gRJBLNWh/SimpleDiscordLink-Universal-3.4.5.jar",
-                    "id": "gRJBLNWh",
+                    "url": "https://cdn.modrinth.com/data/Sh0YauEf/versions/JEv87LBL/SimpleDiscordLink-Universal-3.4.6.jar",
+                    "id": "JEv87LBL",
                     "parent_id": "Sh0YauEf",
                     "hashes": {
-                        "sha512": "626e3c424abbaf9dfb69f73906dbad01d2d1d0d2fdb83b6767395860297c6f55a4b7a91e17fbd76666c032ad8519ff54bf8c4529e7912ba706c986197b88a770",
-                        "sha1": "6321b1003c1e6df824b1f851a7e5089a53441c41"
+                        "sha512": "e043d6e2148adc379a5fc36968ae7a6a3f03bb42b3f577b16cbfcbd694c3f134d20b3051555fccc0b4a789f619c5ace17ab6aa5edce9414ce8eaf3bc81411682",
+                        "sha1": "8df132f3b967d6af18c62f0f8b12525bf6b20e43"
                     },
                     "required_dependencies": [
                         "Nn8Wasaq"
                     ],
-                    "size": 10071903,
-                    "date_published": "2026-09-15T08:15:50.224372Z"
+                    "size": 10073103,
+                    "date_published": "2026-12-27T12:49:04.805005Z"
                 }
             ]
         },
@@ -8997,7 +9000,9 @@
                         "1.21.9",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -10403,7 +10408,7 @@
                 "modrinth": "via-romana"
             },
             "name": {
-                "modrinth": "Via Romana: Infrastructure-Driven Fast Travel"
+                "modrinth": "Via Romana"
             },
             "id": {
                 "modrinth": "FVToiKwr"
@@ -10411,7 +10416,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "via_romana-3.0.1+1.20.1-fabric.jar",
+                    "file_name": "via_romana-3.0.3+1.20.1-fabric.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -10419,18 +10424,18 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/N8EDr2ho/via_romana-3.0.1+1.20.1-fabric.jar",
-                    "id": "N8EDr2ho",
+                    "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/SVHfWJ1F/via_romana-3.0.3+1.20.1-fabric.jar",
+                    "id": "SVHfWJ1F",
                     "parent_id": "FVToiKwr",
                     "hashes": {
-                        "sha512": "f0a72683192ec9e650680413a34f0836393521a8687abac1b6afa07118aff1b69614561cef0df9c74ac6fe9d3f349743ea8e85733d4bbd79e18fff1edf6f716b",
-                        "sha1": "9746fabfb975493b788b2f67498cbb63d14bcdd8"
+                        "sha512": "c7288852782557b2b14f1b971a3bb88768dce5a5f0b54e321e1447f4fdfd5b745f0c9c61c5c44daba3646203c8fac4769e255c0564bc0345d0744f208ee0a0ad",
+                        "sha1": "55155c9c78a5c486db07034b288556c6cb0a8827"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 2814910,
-                    "date_published": "2026-12-26T23:31:32.551325Z"
+                    "size": 2816019,
+                    "date_published": "2026-12-28T03:34:38.834273Z"
                 }
             ]
         },
