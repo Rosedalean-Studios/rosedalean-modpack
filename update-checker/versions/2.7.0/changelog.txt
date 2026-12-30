@@ -3,6 +3,7 @@
 ### Added
 - Rosedalean Core
 - CraftedCore
+- Epic Structures: Dungeons (server-side)
 - Xaero's Minimap (server-side)
 - Xaero's World Map (server-side)
 

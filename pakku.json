@@ -123,6 +123,9 @@
         },
         "xaeros-world-map": {
             "side": "SERVER"
+        },
+        "epic-structures-dungeons": {
+            "side": "SERVER"
         }
     },
     "publish": {
