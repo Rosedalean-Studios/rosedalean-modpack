@@ -44,6 +44,7 @@
 - Fixed a server freeze of about 2 seconds every 10 minutes, caused by hats of despawned mobs that old versions of Hats Renewed kept in the save file
 - WorldEdit uses about 2 GB less RAM on the server
 - Fixed memory leaks in the client from Flywheel (Create), Show Me Your Skin, JourneyMap, GeckoLib and FTB Library that made RAM usage go up with every relog and dimension change
+- Fixed a client crash when a Create contraption carries a player head or a grave
 - Fixed a freeze from Emojiful when the command suggestions had many entries
 - Fixed the letter of the chat key that sometimes appeared in the chat when it opened, mostly on Linux
 - A message on the title screen tells players if the game has too little or too much RAM, configurable in `config/rosedalean_core/memory.json`
