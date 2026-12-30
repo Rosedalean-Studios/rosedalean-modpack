@@ -3,6 +3,8 @@
 ### Added
 - Rosedalean Core
 - CraftedCore
+- Xaero's Minimap (server-side)
+- Xaero's World Map (server-side)
 
 ### Updated
 - CraterLib from 3.1.3 to 3.1.4
@@ -15,6 +17,7 @@
 ### Changed
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
 - Added `config/lss-server-config.json` server configuration override disabling LSS chunk generation and lowering LOD distance, disk reader threads, bandwidth, and queue limits
+- Set `register_minimap_status_effects = false` in `config/xaero/minimap/common.cfg` and `register_status_effects = false` in `config/xaero/world-map/common.cfg` on the server, so players without Xaero's mods can join
 - Blacklisted villagers (`minecraft:villager`) and all signs (`#minecraft:all_signs`, `*:*_sign`) in `config/carryon-common.json`
 - The server resource pack stays loaded after a disconnect and a game restart
 - The game no longer loads resources twice on start

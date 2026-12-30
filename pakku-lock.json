@@ -10609,6 +10609,94 @@
             ]
         },
         {
+            "pakku_id": "SzGSrZMfG8ukQrKs",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeros-minimap"
+            },
+            "name": {
+                "modrinth": "Xaero's Minimap"
+            },
+            "id": {
+                "modrinth": "1bokaNcj"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "xaerominimap-fabric-1.20.1-26.6.0.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/PTqhBV8t/xaerominimap-fabric-1.20.1-26.6.0.jar",
+                    "id": "PTqhBV8t",
+                    "parent_id": "1bokaNcj",
+                    "hashes": {
+                        "sha512": "8d8c3d69f13e62530b0046bf6620b72fb770c9ae63dff3b9f640481f379bae49bf0fc76f11f18a1cd088c2abc74bb7b09bdfbcfd18dffa3a6392c2aff160d4c3",
+                        "sha1": "6f51d266bac01f03d8d3a36d3a68c68cb6313ce8"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 2229001,
+                    "date_published": "2026-10-05T07:41:16.280594Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "MwXVfG1939PKsWEQ",
+            "pakku_links": [
+                "iEv2kdXf9djUrhol"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "xaeros-world-map"
+            },
+            "name": {
+                "modrinth": "Xaero's World Map"
+            },
+            "id": {
+                "modrinth": "NcUtCpym"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/rjV8OOdS/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+                    "id": "rjV8OOdS",
+                    "parent_id": "NcUtCpym",
+                    "hashes": {
+                        "sha512": "f8ad494c46ef1e557bf6ab68fbcbc409e25f4973725e0c2c4b8376e1e32ae66c494b4506c0eb55e1a6ea4cbe5ee1b1390e83565ff2fe60c17048b7429027c0f6",
+                        "sha1": "eab3fd66485e245c824de40657877c41df5d247d"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1451783,
+                    "date_published": "2026-10-05T07:27:11.855460Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "FuYqgXh9xcy6pgTI",
             "pakku_links": [
                 "iEv2kdXf9djUrhol"

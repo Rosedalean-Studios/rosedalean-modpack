@@ -117,6 +117,12 @@
         },
         "lod-server-support": {
             "side": "BOTH"
+        },
+        "xaeros-minimap": {
+            "side": "SERVER"
+        },
+        "xaeros-world-map": {
+            "side": "SERVER"
         }
     },
     "publish": {
