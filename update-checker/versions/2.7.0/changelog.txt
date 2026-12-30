@@ -20,7 +20,7 @@
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
 - Added `config/lss-server-config.json` server configuration override disabling LSS chunk generation and lowering LOD distance, disk reader threads, bandwidth, and queue limits
 - Set `register_minimap_status_effects = false` in `config/xaero/minimap/common.cfg` and `register_status_effects = false` in `config/xaero/world-map/common.cfg` on the server, so players without Xaero's mods can join
-- Added Xaero's Minimap and World Map settings for `rosedalean.com` in `xaero`, so the maps and waypoints from before stay selected
+- Added Xaero's Minimap and World Map settings for `rosedalean.com`, `raknet;rosedalean.com` and `raknetl;rosedalean.com` in `xaero`, so the maps and waypoints from before stay selected
 - Blacklisted villagers (`minecraft:villager`) and all signs (`#minecraft:all_signs`, `*:*_sign`) in `config/carryon-common.json`
 - The server resource pack stays loaded after a disconnect and a game restart
 - The game no longer loads resources twice on start
