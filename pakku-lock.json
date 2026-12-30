@@ -875,44 +875,6 @@
             ]
         },
         {
-            "pakku_id": "eNdFd7m8a42D330y",
-            "type": "MOD",
-            "side": "SERVER",
-            "slug": {
-                "modrinth": "banhammer"
-            },
-            "name": {
-                "modrinth": "BanHammer"
-            },
-            "id": {
-                "modrinth": "Wpqg0ciI"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "banhammer-0.7.1+1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Wpqg0ciI/versions/G7qtTNmv/banhammer-0.7.1+1.20.1.jar",
-                    "id": "G7qtTNmv",
-                    "parent_id": "Wpqg0ciI",
-                    "hashes": {
-                        "sha512": "14b192fb8d4af9b84b33cb1e16dcd7f2fc33dc35d2b9d1981ba8eb03ab163a2c97902bde7c3fe73280d5dda5e289344dad0aebaef64b1be6cac1eddd95f3c9a1",
-                        "sha1": "e3370b25aba96b115c241cb350c6a84b97ae4971"
-                    },
-                    "required_dependencies": [],
-                    "size": 16426486,
-                    "date_published": "2024-01-29T21:37:45.971706Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "7zgSt8jffoInkV9p",
             "type": "MOD",
             "side": "SERVER",

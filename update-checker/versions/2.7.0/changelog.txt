@@ -62,6 +62,7 @@
 ### Removed
 - Almanac (server-side)
 - Anti-Creeper
+- BanHammer (server-side)
 - Better Mount HUD (client-side)
 - Boat Item View (client-side)
 - Chat Heads (client-side)
