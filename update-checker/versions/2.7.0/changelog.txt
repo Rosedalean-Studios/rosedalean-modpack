@@ -14,6 +14,7 @@
 - DragonLib from 3.1.1 to 3.1.2
 - Icy's Better Horses from 2.1.8 to 2.5.1
 - ImmediatelyFast (client-side) from 1.5.6 to 1.5.7
+- Resource Dimension (server-side) from 0.2.0 to 0.2.1
 - Simple Discord Link (server-side) from 3.4.5 to 3.4.6
 - Via Romana: Infrastructure-Driven Fast Travel from 3.0.1 to 3.0.3
 
@@ -46,6 +47,7 @@
 - Fixed a freeze from Emojiful when the command suggestions had many entries
 - Fixed the letter of the chat key that sometimes appeared in the chat when it opened, mostly on Linux
 - A message on the title screen tells players if the game has too little or too much RAM, configurable in `config/rosedalean_core/memory.json`
+- Fixed the resource world showing the world border of the Overworld
 - Fixed the wrong position of the horse hearts and air bubbles while riding
 - Silk Touch on budding amethyst, player head drops, dyeing placed wool and string from wool are configurable in `config/rosedalean_core/gameplay.json`
 - Placed concrete, concrete powder, terracotta, glazed terracotta, glass, glass panes, shulker boxes, candles, candle cakes and banners can now be dyed by using a dye on them
