@@ -808,7 +808,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "BadOptimizations-3.0.1-1.20.1.jar",
+                    "file_name": "BadOptimizations-3.0.3-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -818,16 +818,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/o0bSalN4/BadOptimizations-3.0.1-1.20.1.jar",
-                    "id": "o0bSalN4",
+                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/KqFhqAZ1/BadOptimizations-3.0.3-1.20.1.jar",
+                    "id": "KqFhqAZ1",
                     "parent_id": "g96Z4WVZ",
                     "hashes": {
-                        "sha512": "cd95bc7ec81455790d2e288d7f29c03e21d92d1646467cd4375653a175e3e8ae5144a9884f39784c8ce6bcb7ba07704edf2f8ca4dec7a1ea2e71f945b7f4fe3a",
-                        "sha1": "959ca433a73c221422109a0dd02fd0a6ec75fd3a"
+                        "sha512": "00096cc896e0ac6040cd7490c97b86741565a0df5c8913c1600ebc5432578e7cf88a2a9b4e3a5e5e66016e5d33cc253849bdf29e0601beb18759f18206e6e141",
+                        "sha1": "e05d897327162a68fd58f06b3efb6a07f22bc700"
                     },
                     "required_dependencies": [],
-                    "size": 444649,
-                    "date_published": "2026-11-28T00:21:32.225245Z"
+                    "size": 445225,
+                    "date_published": "2026-12-29T00:27:33.974464Z"
                 }
             ]
         },
@@ -3178,7 +3178,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "create-dragons-plus-fabric-1.20.1-1.11.9.jar",
+                    "file_name": "create-dragons-plus-fabric-1.20.1-1.11.10.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -3186,19 +3186,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/dvnIbsev/create-dragons-plus-fabric-1.20.1-1.11.9.jar",
-                    "id": "dvnIbsev",
+                    "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/yxhNIOpQ/create-dragons-plus-fabric-1.20.1-1.11.10.jar",
+                    "id": "yxhNIOpQ",
                     "parent_id": "dzb1a5WV",
                     "hashes": {
-                        "sha512": "457c204fcd88e6e267ea162abcea6a00b756eceb572435ee6856974363b0047b4c8192001dd71e2a80bbcba2214b973b965d95aa16625a9da966f497f8014b8e",
-                        "sha1": "5f1ae15f4a8888941492a7d8c644453a729d7097"
+                        "sha512": "13aa1046740465a87d8eec399afd14592980ec9a887e8bf6fa8b2deb81e96af6267b185c862fa9051535db3b4bb9845567f6f117b0cb9c72087f4da4e5c123bb",
+                        "sha1": "fa2412850595f1403a53c937184abf39d95bded0"
                     },
                     "required_dependencies": [
                         "Xbc0uyRg",
                         "P7dR8mSH"
                     ],
-                    "size": 811569,
-                    "date_published": "2026-11-18T00:22:36.988724Z"
+                    "size": 837857,
+                    "date_published": "2026-12-29T11:23:59.924459Z"
                 }
             ]
         },
@@ -5739,7 +5739,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "icys-better-horses-2.5.0-modrinth-fab-1.20.1.jar",
+                    "file_name": "icys-better-horses-2.5.1-fab-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -5747,16 +5747,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/JqnmXDLg/icys-better-horses-2.5.0-modrinth-fab-1.20.1.jar",
-                    "id": "JqnmXDLg",
+                    "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/UF55M7yT/icys-better-horses-2.5.1-fab-1.20.1.jar",
+                    "id": "UF55M7yT",
                     "parent_id": "XlUm5I57",
                     "hashes": {
-                        "sha512": "c9fa3de687ef30e982e3769d14b6e71650a035278a487b0ccf8bd0d8b6e9581ea5b571b403bc9d53ec1997188e4982be90ce90188411751365f86c6cb80a9102",
-                        "sha1": "878cbcff5a514eb669142eb33aea26e1ad68458d"
+                        "sha512": "2fb056da3b23eb36297de1e7add9cf4cc626868e61d801121f5545c45e3d6bd5193005c5aa554ec33bcf6705704572af50632211c6553b2d5d729d1806454950",
+                        "sha1": "b61a639e1d15b8b7dc9131dfc1fb17ffb682d53f"
                     },
                     "required_dependencies": [],
-                    "size": 8032701,
-                    "date_published": "2026-12-27T16:19:21.538894Z"
+                    "size": 8043812,
+                    "date_published": "2026-12-28T21:33:47.211321Z"
                 }
             ]
         },
@@ -10576,7 +10576,7 @@
                 "iEv2kdXf9djUrhol"
             ],
             "type": "MOD",
-            "side": "CLIENT",
+            "side": "SERVER",
             "slug": {
                 "modrinth": "xaeros-minimap"
             },
@@ -10620,7 +10620,7 @@
                 "iEv2kdXf9djUrhol"
             ],
             "type": "MOD",
-            "side": "CLIENT",
+            "side": "SERVER",
             "slug": {
                 "modrinth": "xaeros-world-map"
             },
