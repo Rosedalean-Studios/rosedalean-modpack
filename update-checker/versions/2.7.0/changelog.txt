@@ -8,15 +8,18 @@
 - Xaero's World Map (server-side)
 
 ### Updated
+- AsyncParticles (client-side) from 20.1.5.1-alpha.2 to 20.1.5.1-alpha.3
 - BadOptimizations (client-side) from 3.0.1 to 3.0.3
 - CraterLib from 3.1.3 to 3.1.4
 - Create: Dragons Plus from 1.11.9 to 1.11.10
 - DragonLib from 3.1.1 to 3.1.2
 - Icy's Better Horses from 2.1.8 to 2.5.1
 - ImmediatelyFast (client-side) from 1.5.6 to 1.5.7
+- JourneyMap (server-side) from 6.0.9 to 6.0.10
+- Neruina from 3.3.5 to 3.3.6
 - Resource Dimension (server-side) from 0.2.0 to 0.3.0
 - Simple Discord Link (server-side) from 3.4.5 to 3.4.6
-- Via Romana: Infrastructure-Driven Fast Travel from 3.0.1 to 3.0.3
+- Via Romana: Infrastructure-Driven Fast Travel from 3.0.1 to 3.0.4
 
 ### Changed
 - Set `[ioSystem] replaceImpl = false` in `config/c2me.toml` to prevent chunk I/O stalls with LOD Server Support
