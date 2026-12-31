@@ -4,6 +4,7 @@
 - Rosedalean Core
 - CraftedCore
 - Epic Structures: Dungeons (server-side)
+- Vivecraft
 - Xaero's Minimap (server-side)
 - Xaero's World Map (server-side)
 

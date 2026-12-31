@@ -10471,6 +10471,45 @@
             ]
         },
         {
+            "pakku_id": "sG61bGIqiAM6vIDw",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "vivecraft"
+            },
+            "name": {
+                "modrinth": "Vivecraft"
+            },
+            "id": {
+                "modrinth": "wGoQDPN5"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "vivecraft-1.20.1-1.3.19-fabric.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/wGoQDPN5/versions/US1iMIpZ/vivecraft-1.20.1-1.3.19-fabric.jar",
+                    "id": "US1iMIpZ",
+                    "parent_id": "wGoQDPN5",
+                    "hashes": {
+                        "sha512": "530293b3b15429251ccceaf79f9285394a41907320b136b4a77f6204b540049c19787ed5db15044323a23218fe2203f7f9d3ee68b10bb1d0d60a0bc2cb07a348",
+                        "sha1": "e5952d679cfa503473b227d9fd4e5bb8c1a33bf7"
+                    },
+                    "required_dependencies": [],
+                    "size": 6387144,
+                    "date_published": "2026-12-10T12:15:58.482213Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "WV8FbBP5CSRXXTUe",
             "pakku_links": [
                 "GWTGWnxq2X6xFZAP"
